@@ -78,7 +78,6 @@ A research line on how cryptographic mechanisms can make decisions, evidence and
 
 - [**CONTINUUM**](https://github.com/annatchijova/continuum) is an encrypted, local, recoverable life archive: AES-256-GCM, SHA-256 audit chains, deterministic classification and retrieval, access policies and Shamir Secret Sharing for threshold recovery. Optional AI narration only receives already-selected evidence and cannot alter ranking, access, integrity or release decisions.
 - [**PROOF**](https://github.com/annatchijova/proof) verifies payment claims against the Stellar ledger instead of trusting screenshots or data declared by the payer. It reconstructs the transaction facts, checks each claim separately, distinguishes VERIFIED / NOT VERIFIED / INSUFFICIENT EVIDENCE and seals the package with canonical serialization and SHA-256. Its independent verifier detects later tampering; it was exercised end-to-end on Stellar Testnet.
-- [**VELO**](https://github.com/annatchijova/velo) (above) takes the same idea to forensic attestation: only a commitment, the declared verdict and the proof reach the chain, and the circuit constraints prevent producing an invalid attestation by bypassing application-level checks.
 
 Together they explore verifiability without unnecessary disclosure: encrypted local custody, fact verification on a public ledger, and privacy-preserving forensic attestation.
 
@@ -86,34 +85,38 @@ Together they explore verifiability without unnecessary disclosure: encrypted lo
 
 ## Catalog
 
-Repositories grouped by area. Those marked *private* are available on request or under closed development.
+Repositories grouped by area. Public repositories can be opened directly. Private repositories can be opened on request to [anna.tchijova@gmail.com](mailto:anna.tchijova@gmail.com); please write which repository you want to access. Those marked *archived* are kept for reference and are not under active development.
 
 ### Forensics, DFIR and investigation tools
 
 - [**vigia**](https://github.com/annatchijova/vigia) — Hub for the VIGÍA project and supporting materials.
+- [**fracture**](https://github.com/annatchijova/fracture) — DFIR intentionality engine for SIFT that seals verdicts before any LLM sees the evidence and detects fabricated artifacts and false flags.
+- [**Trust-Fracture**](https://github.com/annatchijova/Trust-Fracture) — Graph-based investigation tool for trust-boundary violations in AI agent systems; currently under construction.
+- [**FaultLab-Recovery-Witness**](https://github.com/annatchijova/FaultLab-Recovery-Witness) — AI-powered automotive diagnostic investigation lab that tests competing hypotheses against symptoms and scan reports with QNX-based experiments.
 - [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — Spanish-language archive of VIGÍA's academic documentation, currently maintained as historical material.
-- [**krakadyl**](https://github.com/annatchijova/krakadyl) — Active-investigation agent that preserves evidence, authority and continuity; the AI proposes while a deterministic engine seals every verdict, with SHA-256 receipts and an independent verifier. Built with Meta's Muse Spark and SAM 3.1.
 - [**zaynor**](https://github.com/annatchijova/zaynor) — Local AI-assisted DFIR platform: normalizes and freezes evidence before VIGÍA's deterministic analysis; then lets you explain sealed findings or extend the investigation with read-only queries via CLI, web, API and MCP.
 - [**vigia-cases**](https://github.com/annatchijova/vigia-cases) — Reproducible DFIR benchmark: case material and ground truth kept separate, MITRE ATT&CK mapping, SHA-256 manifests and scoring guide.
 - [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — Technical study guide in Spanish to *Dynamic Incident Response: A Framework for Security Teams* by Joshua Wright, with Ryan Chapman, Megan Roddie-Fonseca and Dean Parsons. This is an original chapter-by-chapter technical synthesis, not a translation; each file attributes the exact source it summarizes.
-- [**forge**](https://github.com/annatchijova/forge) — Local, read-only runtime for reproducible repository audits: specialized analyzers with explicit contracts, preserved evidence and discarded hypotheses, and sealed findings for CLI, Python and MCP.
+- [**forge**](https://github.com/annatchijova/forge) — *Private.* Local, read-only runtime for reproducible repository audits: specialized analyzers with explicit contracts, preserved evidence and discarded hypotheses, and sealed findings for CLI, Python and MCP.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — Multi-language line of Forge, with multi-agent auditing and explicit abstention when the scope can't support a conclusion.
-- [**forge-results**](https://github.com/annatchijova/forge-results) — Per-run manifests, benchmarks and reports, kept separate from the runtime to preserve attribution and reproducibility.
-- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — Intent analysis for merge requests: independent forensic cores examine obfuscated payloads, manipulation and social engineering, and require corroboration before presenting the sealed result to reviewers.
+- [**forge-results**](https://github.com/annatchijova/forge-results) — *Private.* Per-run manifests, benchmarks and reports, kept separate from the runtime to preserve attribution and reproducibility.
+- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *Private.* Intent analysis for merge requests: independent forensic cores examine obfuscated payloads, manipulation and social engineering, and require corroboration before presenting the sealed result to reviewers.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — Each bounded adversarial validation links an observable change in the target to a control failure and to the defensive telemetry that recorded it.
 - [**moira**](https://github.com/annatchijova/moira) — Uses exact rational arithmetic to find the minimal causal cut of a deterministic history: which transitions can be removed to change the outcome.
 - [**siberian**](https://github.com/annatchijova/siberian) — Models investigative silence as coverage: what evidence a collection scope should have produced, what's missing, what's uncertain and what fell out of scope.
-- [**sudo-su**](https://github.com/annatchijova/sudo-su) — Playable Linux forensics investigation in ten levels: filesystem, permissions, processes, logs, sockets, timelines, auditd and privilege escalation.
+- [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archived.* Playable Linux forensics investigation in ten levels: filesystem, permissions, processes, logs, sockets, timelines, auditd and privilege escalation.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Private.* Hackathon laboratory and research workspace.
+- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Local-first file deduplication, visual similarity analysis and provenance tracking for Linux.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Private.* Companion line to ANNACONDA for case analysis and evidence-centered investigation workflows.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Private.* Curated Argentine cybersecurity resources.
 - [**logs**](https://github.com/annatchijova/logs) — *Private.* Operational traces and related artifacts.
 
 ### Cryptography and verifiable records
 
-- [**continuum**](https://github.com/annatchijova/continuum) — Encrypted, local, recoverable personal archive (see above).
-- [**proof**](https://github.com/annatchijova/proof) — Payment verification against the Stellar ledger (see above).
 - [**digital-legacy**](https://github.com/annatchijova/digital-legacy) — *Private.* Predecessor of CONTINUUM: encrypted personal archives, digital legacy and governed access to records.
-- [**audit-chain**](https://github.com/annatchijova/audit-chain) — Append-only logs compared across C, Java and Rust, with SHA-256 chains to detect modification, insertion, deletion or reordering.
+- [**audit-chain**](https://github.com/annatchijova/audit-chain) — *Private.* Append-only logs compared across C, Java and Rust, with SHA-256 chains to detect modification, insertion, deletion or reordering.
+- [**durin**](https://github.com/annatchijova/durin) — Supplier payment operations: invoice processing, duplicate detection, anomaly resolution, policy enforcement, payment batches and operational reporting.
+- [**vertice**](https://github.com/annatchijova/vertice) — Intelligent treasury for ARGt and BRAt on Arbitrum, with invoice review, anomaly detection, payment-batch preparation and independently verifiable on-chain evidence.
 - [**the-black-ledger**](https://github.com/annatchijova/the-black-ledger) — Auditable shared-expense ledger: integer minor units, rational FX with half-even rounding, a hash-chained event log and canonical serialization; balances are derived only from validated events, and narrative signals observe without changing them.
 - [**veridra**](https://github.com/annatchijova/veridra) — Payment claim verifier on Monad: checks transactions against on-chain evidence and records deterministic adjudications.
 - [**muster**](https://github.com/annatchijova/muster) — Collateralized on-chain market to reserve incident response capacity, transfer unused reservations, and enforce service deadlines and dispute resolution.
@@ -134,43 +137,42 @@ Repositories grouped by area. Those marked *private* are available on request or
 
 - [**mutante**](https://github.com/annatchijova/mutante) — Adversarial LLM evaluation by prompt mutation: repeated probes, deterministic scoring, sealed traces and per-attack-family observability.
 - [**mutante_**](https://github.com/annatchijova/mutante_) — *Private.* Companion research line for Mutante.
-- [**argos**](https://github.com/annatchijova/argos) — Analyzes texts through 11 philosophical and linguistic frameworks, with per-framework evidence and reproducible rule-based signals; Gemini's semantic reading stays in a separate layer.
+- [**argos**](https://github.com/annatchijova/argos) — *Private.* Analyzes texts through 11 philosophical and linguistic frameworks, with per-framework evidence and reproducible rule-based signals; Gemini's semantic reading stays in a separate layer.
 - [**wolf-and-cronos**](https://github.com/annatchijova/wolf-and-cronos) — Social engineering analysis through six frameworks with a corroboration gate and CRONOS traces of hypotheses, evidence, discarded alternatives and decisions.
 - [**corvus**](https://github.com/annatchijova/corvus) — *Private.* Applies six theoretical frameworks and personal baselines to Slack conversations, and requires corroboration before escalating.
 - [**gambit**](https://github.com/annatchijova/gambit) — Negotiation copilot that surfaces pressure signals through deterministic lenses and a separate semantic reading; WATCH mode can classify and draft, but the decision to send stays with the person.
 - [**discordia**](https://github.com/annatchijova/discordia) — Reproducible bounded-autonomy experiment: three conviction modules reason about the same microworld, and contradictions trigger mechanical coercion and a persistent incompatibility log.
 - [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Research corpus on reward hacking as a sociotechnical phenomenon from a Social Sciences lens: reference systems, the economy of effort and the limits of observation in LLM agents — asking whether we measure how much reward hacking happens or how much we can recognize.
 - [**ariadne**](https://github.com/annatchijova/ariadne) — Governs high-risk ML decisions: GraphSAGE AML signals must be corroborated by deterministic rules, and decisions are sealed and linked to model and data lineage in DataHub.
-- [**fintech**](https://github.com/annatchijova/fintech) — Deterministic AML alert triage that ranks alerts by risk and expected loss instead of inheriting scanner-assigned severity.
+- [**fintech**](https://github.com/annatchijova/fintech) — *Private.* Deterministic AML alert triage that ranks alerts by risk and expected loss instead of inheriting scanner-assigned severity.
 
 ### Developer tools
 
 - [**crucible**](https://github.com/annatchijova/crucible) — Compiles agent skills (`SKILL.md`) into traceable contracts, analyzes their composition and tests the controls through mutation and behavioral replay.
-- [**cuartel**](https://github.com/annatchijova/cuartel) — MCP registry for a fleet of forensic tools, with renderers for Claude Code, Codex and OpenCode.
+- [**cuartel**](https://github.com/annatchijova/cuartel) — *Private.* MCP registry for a fleet of forensic tools, with renderers for Claude Code, Codex and OpenCode.
 - [**funes-the-memorious**](https://github.com/annatchijova/funes-the-memorious) — Verifiable build provenance, test evidence and tamper detection for QNX 8.0.
+- [**necromancer-archaeology**](https://github.com/annatchijova/necromancer-archaeology) — *Private.* Companion research workspace for reconstructing abandoned software projects.
 - [**koine**](https://github.com/annatchijova/koine) — Integrity gate for multilingual documentation: tracks source blocks and translations by hash, and fails CI on stale, altered or sourceless content.
 - [**necromancer**](https://github.com/annatchijova/necromancer) — Software archaeology for abandoned projects: reconstructs what happened, verifies what remains true and recovers what can be saved.
 - [**to-build-a-fire**](https://github.com/annatchijova/to-build-a-fire) — Takes a read-only snapshot of a merge request, checks bounded authorization invariants and surfaces pending evidence for human review.
-- [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — Private continuous-integration tooling for the Stylometry project.
-- [**phylo**](https://github.com/annatchijova/phylo) — Evolutionary code optimization: an LLM proposes mutations, isolated candidates run tests and benchmarks, and a signed bundle makes the winning change reproducible.
+- [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *Private.* Continuous-integration tooling for the Stylometry project.
+- [**phylo**](https://github.com/annatchijova/phylo) — *Private.* Evolutionary code optimization: an LLM proposes mutations, isolated candidates run tests and benchmarks, and a signed bundle makes the winning change reproducible.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Private.* Experimental research and hackathon workspace.
 
 ### Research and documentation
 
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — Personal archive of research reports written with AI assistance from Anna Tchijova's questions, prompts and editorial decisions.
-- [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — Research and academic documentation for VIGÍA's forensic intent-analysis line.
-- [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — Spanish-language research on zero-knowledge cryptography, forensic attestation and expert identity.
-- [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Social Sciences research on reward hacking as a sociotechnical phenomenon.
-- [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — Technical study guide in Spanish to *Dynamic Incident Response: A Framework for Security Teams* by Joshua Wright, with Ryan Chapman, Megan Roddie-Fonseca and Dean Parsons. This is an original chapter-by-chapter technical synthesis, not a translation; each file attributes the exact source it summarizes.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *Private.* Communication and research skills kept separate from the public engineering skills collection.
 
 ### People, coordination and social good
 
 - [**compass**](https://github.com/annatchijova/compass) — Abductive career exploration: keeps rival hypotheses, proposes real-world experiments and only updates its sealed indices with evidence validated by the person. It's not a personality verdict.
-- [**impetu**](https://github.com/annatchijova/impetu) — Proactive agent for autistic and ADHD people: agrees on a next step based on available energy, uses Gmail and Calendar, keeps memory and comes back with scheduled follow-ups.
+- [**impetu**](https://github.com/annatchijova/impetu) — *Private.* Proactive agent for autistic and ADHD people: agrees on a next step based on available energy, uses Gmail and Calendar, keeps memory and comes back with scheduled follow-ups.
 - [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *Private.* A safe, low-cognitive-load space to practice digital procedures before facing them for real, accompanied by AI — for people who block on a digital task because of cognitive load or executive function, not lack of knowledge.
-- [**lifeline**](https://github.com/annatchijova/lifeline) — Humanitarian coordination: validates constraints and provenance of requests, resources, routes and shelters, generates inspectable dispatch proposals and records human approvals.
-- [**aporia**](https://github.com/annatchijova/aporia) — Turns a group's preferences, availability, budgets and constraints into a viable shared plan; if none exists, identifies the minimal changes that would make one possible.
-- [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — Hydrological reading monitor that detects contradictions between sensors, with traceability and alerts, applied to flood prevention.
+- [**lifeline**](https://github.com/annatchijova/lifeline) — *Private.* Humanitarian coordination: validates constraints and provenance of requests, resources, routes and shelters, generates inspectable dispatch proposals and records human approvals.
+- [**puente**](https://github.com/annatchijova/puente) — Shared hospital clinical record with bidirectional patient–doctor translation, source-grounded explanations, traceable evidence and human-reviewed clinical notes.
+- [**aporia**](https://github.com/annatchijova/aporia) — *Private.* Turns a group's preferences, availability, budgets and constraints into a viable shared plan; if none exists, identifies the minimal changes that would make one possible.
+- [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *Private.* Hydrological reading monitor that detects contradictions between sensors, with traceability and alerts, applied to flood prevention.
 - [**mise**](https://github.com/annatchijova/mise) — Deterministic MCP app for pantry inventory, expiration dates, meal planning, resumable cooking sessions, substitutions and shopping lists.
 - [**nexo**](https://github.com/annatchijova/nexo) — Digital rights cases in Argentina: separates source evidence, claims, derived facts, bounded inferences, legal claims and possible actions; prepares requests but doesn't file them.
 - [**locoporcolt**](https://github.com/annatchijova/locoporcolt) — *Private.* Regulated marketplace connecting sellers and buyers without holding the payment or intermediating the regulated transfer.
@@ -178,12 +180,15 @@ Repositories grouped by area. Those marked *private* are available on request or
 
 ### Interactive media and accessibility
 
-- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — Self-contained bilingual museum of Formula 1 trivia, with fact-or-myth cards, touch navigation and local game state.
-- [**pichon**](https://github.com/annatchijova/pichon) — Satirical interface posing as a national ornithological-human identification and counterintelligence platform.
+- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — *Private.* Self-contained bilingual museum of Formula 1 trivia, with fact-or-myth cards, touch navigation and local game state.
 - [**poes-cabinet**](https://github.com/annatchijova/poes-cabinet) — *Private.* Offline point-and-click escape room: four navigable walls, inventory, logic and cryptography puzzles, hints and saved progress.
-- [**sonya**](https://github.com/annatchijova/sonya) — Generative media notary: audits the prompt, generates and inspects an asset, applies corrections and seals prompt, output, correction and verdict.
+- [**sonya**](https://github.com/annatchijova/sonya) — *Private.* Generative media notary: audits the prompt, generates and inspects an asset, applies corrections and seals prompt, output, correction and verdict.
 - [**rebound**](https://github.com/annatchijova/rebound) — Indoor navigation concept using biomimetic sonar to help visually impaired people find their way.
-- [**splapground**](https://github.com/annatchijova/splapground) — Seated mixed-reality game concept for Meta Quest.
+- [**splapground**](https://github.com/annatchijova/splapground) — *Private.* Seated mixed-reality game concept for Meta Quest.
+
+### Other
+
+- [**pichon**](https://github.com/annatchijova/pichon) — Satirical MaxSAT-based conspiracy-theory system that exposes how an unfalsifiable doctrine discards facts to preserve its conclusion.
 
 ### Agent skills
 

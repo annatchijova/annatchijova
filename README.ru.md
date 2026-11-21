@@ -50,39 +50,45 @@ Zero-knowledge attestation судебно-криминалистических �
 
 ## Каталог
 
-Репозитории сгруппированы по направлениям. Пометка *private* означает закрытую разработку или доступ по запросу.
+Репозитории сгруппированы по направлениям. Публичные репозитории можно открыть напрямую. К закрытым репозиториям можно запросить доступ по адресу [anna.tchijova@gmail.com](mailto:anna.tchijova@gmail.com); укажите нужный репозиторий. Пометка *archived* означает, что репозиторий сохранён для справки и больше не развивается активно.
 
 ### Forensics, DFIR и расследования
 
 - [**vigia**](https://github.com/annatchijova/vigia) — центр проекта VIGÍA и связанные материалы.
-- [**vigia-intent-analysis**](https://github.com/annatchijova/vigia-intent-analysis) — движок анализа намерений DFIR.
+- [**fracture**](https://github.com/annatchijova/fracture) — DFIR intentionality engine для SIFT, который запечатывает вердикты до того, как LLM увидит evidence, и обнаруживает fabricated artifacts и false flags.
+- [**Trust-Fracture**](https://github.com/annatchijova/Trust-Fracture) — graph-based инструмент для исследования нарушений trust boundaries в AI agent systems; пока в разработке.
+- [**FaultLab-Recovery-Witness**](https://github.com/annatchijova/FaultLab-Recovery-Witness) — AI-powered лаборатория автомобильной диагностики, которая проверяет конкурирующие гипотезы по симптомам и scan reports с помощью экспериментов на QNX.
 - [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — испаноязычный архив академической документации VIGÍA.
-- [**krakadyl**](https://github.com/annatchijova/krakadyl) — агент активного расследования с детерминированным sealed verdict.
 - [**zaynor**](https://github.com/annatchijova/zaynor) — локальная DFIR-платформа с AI-assisted analysis.
 - [**vigia-cases**](https://github.com/annatchijova/vigia-cases) — воспроизводимый DFIR benchmark с ground truth и ATT&CK mapping.
 - [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — техническое учебное руководство на испанском по *Dynamic Incident Response: A Framework for Security Teams* Джошуа Райта, при участии Райана Чапмана, Меган Родди-Фонсека и Дина Парсонса. Это не перевод книги, а самостоятельный технический синтез по главам; каждый файл указывает точный источник, который он обобщает.
-- [**annaconda**](https://github.com/annatchijova/annaconda) — автономный DFIR agent fleet.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — ограниченная adversary validation с воспроизводимыми доказательствами.
-- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — forensic MR audit skill для GitLab Orbit.
+- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *private* forensic MR audit skill для GitLab Orbit.
 - [**moira**](https://github.com/annatchijova/moira) — минимальный причинный cut детерминированной истории.
 - [**siberian**](https://github.com/annatchijova/siberian) — анализ следственной тишины и отсутствующих доказательств.
-- [**sudo-su**](https://github.com/annatchijova/sudo-su) — интерактивное расследование Linux forensics.
+- [**sudo-su**](https://github.com/annatchijova/sudo-su) — *archived*, интерактивное расследование Linux forensics.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *private*, лаборатория hackathon и исследовательское пространство.
+- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — локальная дедупликация файлов, анализ визуального сходства и отслеживание происхождения для Linux.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — multi-language forensic repository governance engine.
-- [**forge-results**](https://github.com/annatchijova/forge-results) — manifests, benchmarks и отчёты Forge.
+- [**forge-results**](https://github.com/annatchijova/forge-results) — *private* manifests, benchmarks и отчёты Forge.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *private*, companion line ANNACONDA.
+- [**logs**](https://github.com/annatchijova/logs) — *private*, операционные трассы и связанные артефакты.
 
 ### Криптография и проверяемые записи
+- [**digital-legacy**](https://github.com/annatchijova/digital-legacy) — *private*, предшественник CONTINUUM: зашифрованные личные архивы, цифровое наследие и управляемый доступ к записям.
 
 - [**continuum**](https://github.com/annatchijova/continuum) — локальный зашифрованный и восстанавливаемый архив.
 - [**proof**](https://github.com/annatchijova/proof) — проверка платёжных утверждений по Stellar ledger.
-- [**velo**](https://github.com/annatchijova/velo) — zero-knowledge forensic attestation.
 - [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — публичная испаноязычная база знаний о zero-knowledge cryptography и судебно-криминалистической аттестации.
-- [**audit-chain**](https://github.com/annatchijova/audit-chain) — append-only logs и SHA-256 chains в C, Java и Rust.
+- [**audit-chain**](https://github.com/annatchijova/audit-chain) — *private*, append-only logs и SHA-256 chains в C, Java и Rust.
 - [**the-black-ledger**](https://github.com/annatchijova/the-black-ledger) — проверяемый ledger общих расходов.
+- [**durin**](https://github.com/annatchijova/durin) — операции платежей поставщикам: обработка счетов, обнаружение дубликатов и аномалий, применение политик и платёжные batches.
+- [**vertice**](https://github.com/annatchijova/vertice) — интеллектуальное казначейство для ARGt и BRAt на Arbitrum, с проверкой счетов, обнаружением аномалий и независимой проверкой on-chain evidence.
 - [**veridra**](https://github.com/annatchijova/veridra) — on-chain payment verification на Monad.
 - [**muster**](https://github.com/annatchijova/muster) — on-chain рынок будущей capacity специалистов.
 
 ### Память, происхождение и история агентов
+- [**raven-memory_**](https://github.com/annatchijova/raven-memory_) — *private*, продолжение разработки Raven Memory.
 
 - [**mneme**](https://github.com/annatchijova/mneme) — память агентов как доказательство с chain of custody.
 - [**engram**](https://github.com/annatchijova/engram) — XR-интерфейс для проверяемой памяти MNEME.
@@ -93,47 +99,60 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**mneme_memory_mcp**](https://github.com/annatchijova/mneme_memory_mcp) — *private*, MCP integration Mneme.
 
 ### Adversarial AI и решения высокого риска
+- [**janus**](https://github.com/annatchijova/janus) — *private*, симулятор adversarial social engineering для решений в условиях контекстной неопределённости.
+- [**mutante_**](https://github.com/annatchijova/mutante_) — *private*, companion research line for Mutante.
 
 - [**mutante**](https://github.com/annatchijova/mutante) — adversarial LLM evaluation.
-- [**argos**](https://github.com/annatchijova/argos) — 11 philosophical and linguistic frameworks для анализа текстов.
+- [**argos**](https://github.com/annatchijova/argos) — *private* 11 philosophical and linguistic frameworks для анализа текстов.
 - [**wolf-and-cronos**](https://github.com/annatchijova/wolf-and-cronos) — детерминированный анализ social engineering.
 - [**gambit**](https://github.com/annatchijova/gambit) — negotiation copilot с human-controlled send.
 - [**discordia**](https://github.com/annatchijova/discordia) — эксперимент bounded autonomy.
 - [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — исследовательский корпус о reward hacking как социотехническом явлении.
 - [**ariadne**](https://github.com/annatchijova/ariadne) — auditable AML verdicts в DataHub.
-- [**fintech**](https://github.com/annatchijova/fintech) — детерминированный AML alert triage.
+- [**fintech**](https://github.com/annatchijova/fintech) — *private* детерминированный AML alert triage.
 - [**corvus**](https://github.com/annatchijova/corvus) — *private*, анализ разговоров Slack.
 
 ### Инструменты разработки и исследовательская документация
+- [**forge**](https://github.com/annatchijova/forge) — *private*, локальный read-only runtime для воспроизводимых аудитов репозиториев.
+- [**phylo**](https://github.com/annatchijova/phylo) — *private*, evolutionary code optimization с изолированными кандидатами, тестами и benchmarks.
+- [**phylo-google**](https://github.com/annatchijova/phylo-google) — *private*, линия PHYLO для платформы Google.
+- [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *private*, continuous-integration tooling для Stylometry.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *private*, экспериментальное исследовательское и hackathon-пространство.
 
 - [**crucible**](https://github.com/annatchijova/crucible) — компиляция agent skills в traceable contracts.
-- [**cuartel**](https://github.com/annatchijova/cuartel) — MCP registry forensic tool fleet.
+- [**cuartel**](https://github.com/annatchijova/cuartel) — *private* MCP registry forensic tool fleet.
 - [**koine**](https://github.com/annatchijova/koine) — integrity gate для многоязычной документации.
 - [**to-build-a-fire**](https://github.com/annatchijova/to-build-a-fire) — evidence-driven review для agentic DevSecOps.
 - [**funes-the-memorious**](https://github.com/annatchijova/funes-the-memorious) — verifiable build provenance и test evidence для QNX 8.0.
+- [**necromancer-archaeology**](https://github.com/annatchijova/necromancer-archaeology) — *private*, исследовательское пространство для реконструкции заброшенных software projects.
 - [**necromancer**](https://github.com/annatchijova/necromancer) — software archaeology для заброшенных проектов.
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — архив исследовательских отчётов, созданных с помощью ИИ.
-- [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — исследовательская и академическая документация линии forensic intent analysis VIGÍA.
-- [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — испаноязычное исследование zero-knowledge cryptography, forensic attestation и экспертной идентичности.
-- [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — исследование reward hacking как социотехнического явления с точки зрения социальных наук.
-- [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — техническое учебное руководство на испанском по *Dynamic Incident Response: A Framework for Security Teams* Джошуа Райта, при участии Райана Чапмана, Меган Родди-Фонсека и Дина Парсонса. Это не перевод книги, а самостоятельный технический синтез по главам; каждый файл указывает точный источник, который он обобщает.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *private*, skills по коммуникации и исследованию, отдельно от публичной коллекции инженерных skills.
 - [**SKILLS**](https://github.com/annatchijova/SKILLS) — 92 оригинальные skills для агентной разработки.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *private*, аргентинские ресурсы по кибербезопасности; доступ по разрешению.
 
 ### Люди, координация и социальное благо
+- [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *private*, мониторинг гидрологических показаний и противоречий между сенсорами для предотвращения наводнений.
+- [**locoporcolt**](https://github.com/annatchijova/locoporcolt) — *private*, регулируемый marketplace, соединяющий продавцов и покупателей без хранения платежа.
+- [**proyectohermana**](https://github.com/annatchijova/proyectohermana) — *private*, права человека и поддержка сообщества.
+- [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *private*, безопасное пространство с низкой когнитивной нагрузкой для практики цифровых процедур.
 
 - [**compass**](https://github.com/annatchijova/compass) — abductive career discovery.
-- [**impetu**](https://github.com/annatchijova/impetu) — proactive assistant для аутичных людей и людей с ADHD.
-- [**lifeline**](https://github.com/annatchijova/lifeline) — inspectable humanitaria coordination.
-- [**aporia**](https://github.com/annatchijova/aporia) — совместное планирование с ограничениями группы.
+- [**impetu**](https://github.com/annatchijova/impetu) — *private* proactive assistant для аутичных людей и людей с ADHD.
+- [**lifeline**](https://github.com/annatchijova/lifeline) — *private* inspectable humanitaria coordination.
+- [**puente**](https://github.com/annatchijova/puente) — общая больничная клиническая запись с двунаправленным переводом между пациентом и врачом, source-grounded explanations, traceable evidence и human review.
+- [**aporia**](https://github.com/annatchijova/aporia) — *private* совместное планирование с ограничениями группы.
 - [**mise**](https://github.com/annatchijova/mise) — детерминированный MCP-помощник для кухни и покупок.
 - [**nexo**](https://github.com/annatchijova/nexo) — verifiable digital-rights case graph.
 
 ### Интерактивные медиа и доступность
+- [**poes-cabinet**](https://github.com/annatchijova/poes-cabinet) — *private*, offline point-and-click escape room с логическими и криптографическими puzzles.
 
-- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — двуязычный интерактивный музей Formula 1.
-- [**pichon**](https://github.com/annatchijova/pichon) — сатирический интерфейс идентификации и контрразведки.
+- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — *private* двуязычный интерактивный музей Formula 1.
 - [**rebound**](https://github.com/annatchijova/rebound) — biomimetic echolocation для навигации незрячих.
-- [**splapground**](https://github.com/annatchijova/splapground) — seated mixed-reality playground для Meta Quest.
-- [**sonya**](https://github.com/annatchijova/sonya) — notarization pipeline для generative media.
+- [**splapground**](https://github.com/annatchijova/splapground) — *private* seated mixed-reality playground для Meta Quest.
+- [**sonya**](https://github.com/annatchijova/sonya) — *private* notarization pipeline для generative media.
+
+### Другое
+
+- [**pichon**](https://github.com/annatchijova/pichon) — сатирическая MaxSAT-система о conspiracy theories, показывающая, как неопровержимая доктрина отбрасывает факты, чтобы сохранить вывод.

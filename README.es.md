@@ -78,7 +78,6 @@ Una línea de investigación sobre cómo los mecanismos criptográficos pueden h
 
 - [**CONTINUUM**](https://github.com/annatchijova/continuum) es un archivo de vida cifrado, local y recuperable: AES-256-GCM, cadenas de auditoría SHA-256, clasificación y recuperación deterministas, políticas de acceso y Shamir Secret Sharing para recuperación por umbral. La narración opcional con IA recibe solo evidencia ya seleccionada y no puede alterar el ranking, el acceso, la integridad ni las decisiones de liberación.
 - [**PROOF**](https://github.com/annatchijova/proof) verifica reclamos de pago contra el ledger de Stellar, en lugar de confiar en capturas de pantalla o datos declarados por quien paga. Reconstruye los hechos de la transacción, comprueba cada afirmación por separado, distingue VERIFIED / NOT VERIFIED / INSUFFICIENT EVIDENCE y sella el paquete con serialización canónica y SHA-256. Su verificador independiente detecta alteraciones posteriores; se ejercitó end-to-end en Stellar Testnet.
-- [**VELO**](https://github.com/annatchijova/velo) (arriba) lleva la misma idea a la atestación forense: solo un compromiso, el veredicto declarado y la prueba llegan a la cadena, y las restricciones del circuito impiden producir una atestación inválida esquivando los controles de la aplicación.
 
 En conjunto exploran la verificabilidad sin divulgación innecesaria: custodia local cifrada, verificación de hechos en un ledger público y atestación forense con privacidad.
 
@@ -86,34 +85,38 @@ En conjunto exploran la verificabilidad sin divulgación innecesaria: custodia l
 
 ## Catálogo
 
-Los repositorios agrupados por área. Los marcados como *privado* están disponibles a pedido o en desarrollo cerrado.
+Los repositorios están agrupados por área. Los repositorios públicos se pueden abrir directamente. Los repositorios privados se pueden abrir a pedido escribiendo a [anna.tchijova@gmail.com](mailto:anna.tchijova@gmail.com); indicá qué repositorio querés consultar. Los marcados como *archivado* se conservan como referencia y no tienen desarrollo activo.
 
 ### Forense, DFIR y herramientas de investigación
 
 - [**vigia**](https://github.com/annatchijova/vigia) — Centro del proyecto VIGÍA y materiales complementarios.
+- [**fracture**](https://github.com/annatchijova/fracture) — Motor de intencionalidad DFIR para SIFT que sella los veredictos antes de que cualquier LLM vea la evidencia y detecta artefactos fabricados y falsos positivos.
+- [**Trust-Fracture**](https://github.com/annatchijova/Trust-Fracture) — Herramienta de investigación basada en grafos para violaciones de límites de confianza en sistemas de agentes de IA; actualmente en construcción.
+- [**FaultLab-Recovery-Witness**](https://github.com/annatchijova/FaultLab-Recovery-Witness) — Laboratorio de investigación diagnóstica automotriz asistida por IA que prueba hipótesis rivales contra síntomas e informes de escaneo mediante experimentos basados en QNX.
 - [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — Archivo en español de la documentación académica de VIGÍA, actualmente mantenido como material histórico.
-- [**krakadyl**](https://github.com/annatchijova/krakadyl) — Agente de investigación activa que preserva evidencia, autoridad y continuidad; la IA propone mientras un motor determinista sella cada veredicto, con recibos SHA-256 y un verificador independiente. Construido con Muse Spark y SAM 3.1 de Meta.
 - [**zaynor**](https://github.com/annatchijova/zaynor) — Plataforma DFIR local asistida por IA: normaliza y congela la evidencia antes del análisis determinista de VIGÍA; después permite explicar hallazgos sellados o ampliar la investigación con consultas de solo lectura por CLI, web, API y MCP.
 - [**vigia-cases**](https://github.com/annatchijova/vigia-cases) — Benchmark DFIR reproducible: material de casos y ground truth separados, mapeo MITRE ATT&CK, manifests SHA-256 y guía de scoring.
 - [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — Guía de estudio técnica en español de *Dynamic Incident Response: A Framework for Security Teams*, de Joshua Wright, con Ryan Chapman, Megan Roddie-Fonseca y Dean Parsons. No es una traducción del libro: es una síntesis técnica propia, capítulo por capítulo, escrita en español; cada archivo atribuye la fuente exacta que resume.
-- [**forge**](https://github.com/annatchijova/forge) — Runtime local, de solo lectura, para auditorías reproducibles de repositorios: analizadores especializados con contratos explícitos, evidencia e hipótesis descartadas conservadas y hallazgos sellados para CLI, Python y MCP.
+- [**forge**](https://github.com/annatchijova/forge) — *Privado.* Runtime local, de solo lectura, para auditorías reproducibles de repositorios: analizadores especializados con contratos explícitos, evidencia e hipótesis descartadas conservadas y hallazgos sellados para CLI, Python y MCP.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — Línea multilenguaje de Forge, con auditoría multiagente y abstención explícita cuando el alcance no permite sostener una conclusión.
-- [**forge-results**](https://github.com/annatchijova/forge-results) — Manifests, benchmarks e informes por ejecución, separados del runtime para mantener atribución y reproducibilidad.
-- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — Análisis de intención en merge requests: núcleos forenses independientes examinan payloads ofuscados, manipulación e ingeniería social, y exigen corroboración antes de presentar el resultado sellado a quienes revisan.
+- [**forge-results**](https://github.com/annatchijova/forge-results) — *Privado.* Manifests, benchmarks e informes por ejecución, separados del runtime para mantener atribución y reproducibilidad.
+- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *Privado.* Análisis de intención en merge requests: núcleos forenses independientes examinan payloads ofuscados, manipulación e ingeniería social, y exigen corroboración antes de presentar el resultado sellado a quienes revisan.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — Cada validación adversarial acotada vincula un cambio observable en el objetivo con una falla de control y con la telemetría defensiva que lo registra.
 - [**moira**](https://github.com/annatchijova/moira) — Encuentra con aritmética racional exacta el corte causal mínimo de un historial determinista: qué transiciones se pueden quitar para cambiar el resultado.
 - [**siberian**](https://github.com/annatchijova/siberian) — Modela el silencio investigativo como cobertura: qué evidencia debería haber producido un alcance de recolección, qué falta, qué es incierto y qué quedó fuera de alcance.
-- [**sudo-su**](https://github.com/annatchijova/sudo-su) — Investigación jugable de forense Linux en diez niveles: filesystem, permisos, procesos, logs, sockets, timelines, auditd y escalada de privilegios.
+- [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archivado.* Investigación jugable de forense Linux en diez niveles: filesystem, permisos, procesos, logs, sockets, timelines, auditd y escalada de privilegios.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Privado.* Laboratorio de hackathon y espacio de investigación.
+- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Deduplicación local de archivos, análisis de similitud visual y seguimiento de procedencia para Linux.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Privado.* Línea complementaria de ANNACONDA para análisis de casos y flujos de investigación centrados en evidencia.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Privado.* Recursos curados de ciberseguridad argentina.
 - [**logs**](https://github.com/annatchijova/logs) — *Privado.* Trazas operativas y artefactos relacionados.
 
 ### Criptografía y registros verificables
 
-- [**continuum**](https://github.com/annatchijova/continuum) — Archivo personal cifrado, local y recuperable (ver arriba).
-- [**proof**](https://github.com/annatchijova/proof) — Verificación de pagos contra el ledger de Stellar (ver arriba).
 - [**digital-legacy**](https://github.com/annatchijova/digital-legacy) — *Privado.* Antecesor de CONTINUUM: archivos personales cifrados, legado digital y acceso gobernado a los registros.
-- [**audit-chain**](https://github.com/annatchijova/audit-chain) — Registros append-only en C, Java y Rust comparados, con cadenas SHA-256 para detectar modificación, inserción, borrado o reordenamiento.
+- [**audit-chain**](https://github.com/annatchijova/audit-chain) — *Privado.* Registros append-only en C, Java y Rust comparados, con cadenas SHA-256 para detectar modificación, inserción, borrado o reordenamiento.
+- [**durin**](https://github.com/annatchijova/durin) — Operaciones de pagos a proveedores: procesamiento de facturas, detección de duplicados, resolución de anomalías, aplicación de políticas, lotes de pago e informes operativos.
+- [**vertice**](https://github.com/annatchijova/vertice) — Tesorería inteligente para ARGt y BRAt sobre Arbitrum, con revisión de facturas, detección de anomalías, preparación de lotes de pago y evidencia on-chain verificable de forma independiente.
 - [**the-black-ledger**](https://github.com/annatchijova/the-black-ledger) — Libro de gastos compartidos auditable: unidades enteras mínimas, conversión de moneda racional con redondeo half-even, un registro de eventos encadenado por hash y serialización canónica; los saldos se derivan solo de eventos validados, y las señales narrativas observan sin modificarlos.
 - [**veridra**](https://github.com/annatchijova/veridra) — Verificador de afirmaciones de pago en Monad: contrasta transacciones con evidencia de la cadena y registra adjudicaciones deterministas.
 - [**muster**](https://github.com/annatchijova/muster) — Mercado on-chain con colateral para reservar capacidad de respuesta a incidentes, transferir reservas no utilizadas y hacer cumplir plazos y resolución de disputas.
@@ -134,43 +137,42 @@ Los repositorios agrupados por área. Los marcados como *privado* están disponi
 
 - [**mutante**](https://github.com/annatchijova/mutante) — Evaluación adversarial de LLM por mutación de prompts: probes repetidos, scoring determinista, trazas selladas y observabilidad por familia de ataque.
 - [**mutante_**](https://github.com/annatchijova/mutante_) — *Privado.* Línea complementaria de investigación de Mutante.
-- [**argos**](https://github.com/annatchijova/argos) — Analiza textos desde 11 marcos filosóficos y lingüísticos, con evidencia por marco y señales reproducibles basadas en reglas; la lectura semántica de Gemini queda en una capa separada.
+- [**argos**](https://github.com/annatchijova/argos) — *Privado.* Analiza textos desde 11 marcos filosóficos y lingüísticos, con evidencia por marco y señales reproducibles basadas en reglas; la lectura semántica de Gemini queda en una capa separada.
 - [**wolf-and-cronos**](https://github.com/annatchijova/wolf-and-cronos) — Análisis de ingeniería social desde seis marcos con gate de corroboración y trazas CRONOS de hipótesis, evidencia, alternativas descartadas y decisiones.
 - [**corvus**](https://github.com/annatchijova/corvus) — *Privado.* Aplica seis marcos teóricos y baselines personales a conversaciones de Slack, y exige corroboración antes de escalar.
 - [**gambit**](https://github.com/annatchijova/gambit) — Copiloto de negociación que expone señales de presión con lentes deterministas y una lectura semántica separada; el modo WATCH puede clasificar y preparar borradores, pero la decisión de enviar sigue siendo de la persona.
 - [**discordia**](https://github.com/annatchijova/discordia) — Experimento reproducible de autonomía acotada: tres módulos de convicción razonan sobre un mismo micromundo, y las contradicciones activan coerción mecánica y un registro persistente de incompatibilidades.
 - [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Corpus de investigación sobre el reward hacking como fenómeno sociotécnico desde las Ciencias Sociales: sistemas de referencia, la economía del esfuerzo y los límites de observación en agentes LLM — preguntando si medimos cuánto reward hacking ocurre o cuánto somos capaces de reconocer.
 - [**ariadne**](https://github.com/annatchijova/ariadne) — Gobierna decisiones de ML de alto riesgo: las señales GraphSAGE para AML deben corroborarse con reglas deterministas, y las decisiones se sellan y se vinculan al linaje de modelo y datos en DataHub.
-- [**fintech**](https://github.com/annatchijova/fintech) — Triage determinista de alertas AML que las ordena por riesgo y pérdida esperada, en vez de heredar la severidad que asignó un scanner.
+- [**fintech**](https://github.com/annatchijova/fintech) — *Privado.* Triage determinista de alertas AML que las ordena por riesgo y pérdida esperada, en vez de heredar la severidad que asignó un scanner.
 
 ### Herramientas para desarrollo
 
 - [**crucible**](https://github.com/annatchijova/crucible) — Compila skills de agentes (`SKILL.md`) como contratos trazables, analiza su composición y prueba los controles mediante mutaciones y replay conductual.
-- [**cuartel**](https://github.com/annatchijova/cuartel) — Registro MCP para una flota de herramientas forenses, con renderers para Claude Code, Codex y OpenCode.
+- [**cuartel**](https://github.com/annatchijova/cuartel) — *Privado.* Registro MCP para una flota de herramientas forenses, con renderers para Claude Code, Codex y OpenCode.
 - [**funes-the-memorious**](https://github.com/annatchijova/funes-the-memorious) — Procedencia verificable de builds, evidencia de pruebas y detección de alteraciones para QNX 8.0.
+- [**necromancer-archaeology**](https://github.com/annatchijova/necromancer-archaeology) — *Privado.* Espacio de investigación complementario para reconstruir proyectos de software abandonados.
 - [**koine**](https://github.com/annatchijova/koine) — Gate de integridad para documentación multilingüe: sigue bloques fuente y traducciones por hash, y hace fallar CI ante contenido desactualizado, alterado o sin fuente.
 - [**necromancer**](https://github.com/annatchijova/necromancer) — Arqueología de software para proyectos abandonados: reconstruye qué pasó, verifica qué sigue siendo cierto y recupera lo que se puede salvar.
 - [**to-build-a-fire**](https://github.com/annatchijova/to-build-a-fire) — Captura una instantánea de solo lectura del merge request, comprueba invariantes acotados de autorización y presenta la evidencia pendiente para revisión humana.
-- [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — Herramientas privadas de integración continua para el proyecto Stylometry.
-- [**phylo**](https://github.com/annatchijova/phylo) — Optimización evolutiva de código: un LLM propone mutaciones, candidatos aislados corren pruebas y benchmarks, y un bundle firmado vuelve reproducible el cambio ganador.
+- [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *Privado.* Herramientas de integración continua para el proyecto Stylometry.
+- [**phylo**](https://github.com/annatchijova/phylo) — *Privado.* Optimización evolutiva de código: un LLM propone mutaciones, candidatos aislados corren pruebas y benchmarks, y un bundle firmado vuelve reproducible el cambio ganador.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Privado.* Espacio experimental de investigación y hackathon.
 
 ### Investigación y documentación
 
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — Archivo personal de informes de investigación escritos con asistencia de IA a partir de preguntas, prompts y decisiones editoriales de Anna Tchijova.
-- [**vigia-intent-analysis-docs**](https://github.com/annatchijova/vigia-intent-analysis-docs) — Investigación y documentación académica de la línea de análisis de intención forense de VIGÍA.
-- [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — Investigación en español sobre criptografía de conocimiento cero, atestación forense e identidad experta.
-- [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Investigación desde las Ciencias Sociales sobre el reward hacking como fenómeno sociotécnico.
-- [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — Guía de estudio técnica en español de *Dynamic Incident Response: A Framework for Security Teams*, de Joshua Wright, con Ryan Chapman, Megan Roddie-Fonseca y Dean Parsons. No es una traducción del libro: es una síntesis técnica propia, capítulo por capítulo, escrita en español; cada archivo atribuye la fuente exacta que resume.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *Privado.* Skills de comunicación e investigación, separadas de la colección pública de skills de ingeniería.
 
 ### Personas, coordinación y beneficio social
 
 - [**compass**](https://github.com/annatchijova/compass) — Exploración vocacional abductiva: mantiene hipótesis rivales, propone experimentos en el mundo real y solo actualiza sus índices sellados con evidencia validada por la persona. No es un veredicto de personalidad.
-- [**impetu**](https://github.com/annatchijova/impetu) — Agente proactivo para personas autistas y con TDAH: acuerda un próximo paso según la energía disponible, usa Gmail y Calendar, mantiene memoria y vuelve con seguimientos programados.
+- [**impetu**](https://github.com/annatchijova/impetu) — *Privado.* Agente proactivo para personas autistas y con TDAH: acuerda un próximo paso según la energía disponible, usa Gmail y Calendar, mantiene memoria y vuelve con seguimientos programados.
 - [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *Privado.* Un espacio seguro y de baja carga cognitiva para practicar trámites digitales antes de enfrentarlos de verdad, acompañado por IA — para personas que se bloquean ante una tarea digital por carga cognitiva o funciones ejecutivas, no por falta de conocimiento.
-- [**lifeline**](https://github.com/annatchijova/lifeline) — Coordinación humanitaria: valida restricciones y procedencia de pedidos, recursos, rutas y refugios, genera propuestas de despacho inspeccionables y registra aprobaciones humanas.
-- [**aporia**](https://github.com/annatchijova/aporia) — Convierte preferencias, disponibilidad, presupuestos y restricciones de un grupo en un plan compartido viable; si no hay ninguno, identifica los cambios mínimos que lo harían posible.
-- [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — Monitoreo de lecturas hidrológicas que detecta contradicciones entre sensores, con trazabilidad y alertas, aplicado a la prevención de inundaciones.
+- [**lifeline**](https://github.com/annatchijova/lifeline) — *Privado.* Coordinación humanitaria: valida restricciones y procedencia de pedidos, recursos, rutas y refugios, genera propuestas de despacho inspeccionables y registra aprobaciones humanas.
+- [**puente**](https://github.com/annatchijova/puente) — Registro clínico hospitalario compartido con traducción bidireccional entre pacientes y profesionales, explicaciones ancladas en fuentes, evidencia trazable y notas revisadas por humanos.
+- [**aporia**](https://github.com/annatchijova/aporia) — *Privado.* Convierte preferencias, disponibilidad, presupuestos y restricciones de un grupo en un plan compartido viable; si no hay ninguno, identifica los cambios mínimos que lo harían posible.
+- [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *Privado.* Monitoreo de lecturas hidrológicas que detecta contradicciones entre sensores, con trazabilidad y alertas, aplicado a la prevención de inundaciones.
 - [**mise**](https://github.com/annatchijova/mise) — App MCP determinista para despensa, vencimientos, planificación de comidas, sesiones de cocina reanudables, sustituciones y listas de compras.
 - [**nexo**](https://github.com/annatchijova/nexo) — Casos de derechos digitales en Argentina: separa evidencia fuente, afirmaciones, hechos derivados, inferencias acotadas, reclamos legales y acciones posibles; prepara solicitudes, pero no las presenta.
 - [**locoporcolt**](https://github.com/annatchijova/locoporcolt) — *Privado.* Marketplace regulado que conecta vendedores y compradores sin custodiar el pago ni intermediar la transferencia regulada.
@@ -178,12 +180,15 @@ Los repositorios agrupados por área. Los marcados como *privado* están disponi
 
 ### Medios interactivos y accesibilidad
 
-- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — Museo bilingüe y autocontenido de curiosidades de Fórmula 1, con tarjetas fact-or-myth, navegación táctil y estado de juego local.
-- [**pichon**](https://github.com/annatchijova/pichon) — Interfaz satírica que se presenta como plataforma nacional de identificación ornitológico-humana y contrainteligencia.
+- [**f1-mythos**](https://github.com/annatchijova/f1-mythos) — *Privado.* Museo bilingüe y autocontenido de curiosidades de Fórmula 1, con tarjetas fact-or-myth, navegación táctil y estado de juego local.
 - [**poes-cabinet**](https://github.com/annatchijova/poes-cabinet) — *Privado.* Escape room offline point-and-click: cuatro paredes navegables, inventario, puzzles de lógica y criptografía, pistas y progreso guardado.
-- [**sonya**](https://github.com/annatchijova/sonya) — Notaría de medios generativos: audita el prompt, genera e inspecciona un asset, aplica correcciones y sella prompt, salida, corrección y veredicto.
+- [**sonya**](https://github.com/annatchijova/sonya) — *Privado.* Notaría de medios generativos: audita el prompt, genera e inspecciona un asset, aplica correcciones y sella prompt, salida, corrección y veredicto.
 - [**rebound**](https://github.com/annatchijova/rebound) — Concepto de navegación interior con sonar biomimético para la orientación de personas con discapacidad visual.
-- [**splapground**](https://github.com/annatchijova/splapground) — Concepto de juego de realidad mixta sentado para Meta Quest.
+- [**splapground**](https://github.com/annatchijova/splapground) — *Privado.* Concepto de juego de realidad mixta sentado para Meta Quest.
+
+### Otros
+
+- [**pichon**](https://github.com/annatchijova/pichon) — Sistema satírico de teorías conspirativas basado en MaxSAT que muestra cómo una doctrina irrefutable descarta hechos para preservar su conclusión.
 
 ### Skills para agentes
 
