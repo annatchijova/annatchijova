@@ -50,7 +50,7 @@ Formalizes forensic intent analysis as an executable deterministic system. It co
 
 ### [KRAKADYL](https://github.com/annatchijova/krakadyl)
 
-An active-investigation agent that keeps a case's evidence, authority and continuity intact under time pressure. The AI proposes, and a deterministic engine decides and seals every verdict before any model is called — SHA-256 receipts, no float in the decision path, and an independent standard-library verifier. Reported is not verified: it separates work that was assigned, reported done and independently verified, and never silently expands a mandate. Built with Meta's Muse Spark and SAM 3.1 for the Meta Global AI Developer Hackathon; live showcase at [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
+An active-investigation agent that keeps a case's evidence, authority and continuity intact under time pressure. The AI proposes, and a deterministic engine decides and seals every verdict before any model is called — SHA-256 receipts, no float in the decision path, and an independent standard-library verifier. Reported is not verified: it separates work that was assigned, reported done and independently verified, and never silently expands a mandate. Built with Meta's Muse Spark and SAM 3.1 for the Meta Global AI Developer project-sprint; live showcase at [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
 
 ### [JANUS](https://github.com/annatchijova/janus) · private repo, preparing launch for SMBs
 
@@ -105,7 +105,7 @@ Repositories grouped by area. Public repositories can be opened directly. Privat
 - [**moira**](https://github.com/annatchijova/moira) — Uses exact rational arithmetic to find the minimal causal cut of a deterministic history: which transitions can be removed to change the outcome.
 - [**siberian**](https://github.com/annatchijova/siberian) — Models investigative silence as coverage: what evidence a collection scope should have produced, what's missing, what's uncertain and what fell out of scope.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archived.* Playable Linux forensics investigation in ten levels: filesystem, permissions, processes, logs, sockets, timelines, auditd and privilege escalation.
-- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Private.* Hackathon laboratory and research workspace.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Private.* project-sprint laboratory and research workspace.
 - [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Local-first file deduplication, visual similarity analysis and provenance tracking for Linux.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Private.* Companion line to ANNACONDA for case analysis and evidence-centered investigation workflows.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Private.* Curated Argentine cybersecurity resources.
@@ -157,7 +157,7 @@ Repositories grouped by area. Public repositories can be opened directly. Privat
 - [**to-build-a-fire**](https://github.com/annatchijova/to-build-a-fire) — Takes a read-only snapshot of a merge request, checks bounded authorization invariants and surfaces pending evidence for human review.
 - [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *Private.* Continuous-integration tooling for the Stylometry project.
 - [**phylo**](https://github.com/annatchijova/phylo) — *Private.* Evolutionary code optimization: an LLM proposes mutations, isolated candidates run tests and benchmarks, and a signed bundle makes the winning change reproducible.
-- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Private.* Experimental research and hackathon workspace.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Private.* Experimental research and project-sprint workspace.
 
 ### Research and documentation
 

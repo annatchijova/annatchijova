@@ -50,7 +50,7 @@ Formaliza el análisis de intención forense como un sistema determinista ejecut
 
 ### [KRAKADYL](https://github.com/annatchijova/krakadyl)
 
-Un agente de investigación activa que mantiene intactas la evidencia, la autoridad y la continuidad de un caso bajo presión de tiempo. La IA propone, y un motor determinista decide y sella cada veredicto antes de llamar a ningún modelo — recibos SHA-256, sin coma flotante en la ruta de decisión, y un verificador independiente de biblioteca estándar. Lo reportado no está verificado: separa el trabajo asignado, el reportado como hecho y el verificado de forma independiente, y nunca amplía un mandato en silencio. Construido con Muse Spark y SAM 3.1 de Meta para el Meta Global AI Developer Hackathon; showcase en vivo en [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
+Un agente de investigación activa que mantiene intactas la evidencia, la autoridad y la continuidad de un caso bajo presión de tiempo. La IA propone, y un motor determinista decide y sella cada veredicto antes de llamar a ningún modelo — recibos SHA-256, sin coma flotante en la ruta de decisión, y un verificador independiente de biblioteca estándar. Lo reportado no está verificado: separa el trabajo asignado, el reportado como hecho y el verificado de forma independiente, y nunca amplía un mandato en silencio. Construido con Muse Spark y SAM 3.1 de Meta para el Meta Global AI Developer project-sprint; showcase en vivo en [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
 
 ### [JANUS](https://github.com/annatchijova/janus) · repositorio privado, en preparación para pymes
 
@@ -105,7 +105,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**moira**](https://github.com/annatchijova/moira) — Encuentra con aritmética racional exacta el corte causal mínimo de un historial determinista: qué transiciones se pueden quitar para cambiar el resultado.
 - [**siberian**](https://github.com/annatchijova/siberian) — Modela el silencio investigativo como cobertura: qué evidencia debería haber producido un alcance de recolección, qué falta, qué es incierto y qué quedó fuera de alcance.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archivado.* Investigación jugable de forense Linux en diez niveles: filesystem, permisos, procesos, logs, sockets, timelines, auditd y escalada de privilegios.
-- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Privado.* Laboratorio de hackathon y espacio de investigación.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Privado.* Laboratorio de project-sprint y espacio de investigación.
 - [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Deduplicación local de archivos, análisis de similitud visual y seguimiento de procedencia para Linux.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Privado.* Línea complementaria de ANNACONDA para análisis de casos y flujos de investigación centrados en evidencia.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Privado.* Recursos curados de ciberseguridad argentina.
@@ -157,7 +157,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**to-build-a-fire**](https://github.com/annatchijova/to-build-a-fire) — Captura una instantánea de solo lectura del merge request, comprueba invariantes acotados de autorización y presenta la evidencia pendiente para revisión humana.
 - [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *Privado.* Herramientas de integración continua para el proyecto Stylometry.
 - [**phylo**](https://github.com/annatchijova/phylo) — *Privado.* Optimización evolutiva de código: un LLM propone mutaciones, candidatos aislados corren pruebas y benchmarks, y un bundle firmado vuelve reproducible el cambio ganador.
-- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Privado.* Espacio experimental de investigación y hackathon.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Privado.* Espacio experimental de investigación y project-sprint.
 
 ### Investigación y documentación
 

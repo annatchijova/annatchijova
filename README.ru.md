@@ -67,7 +67,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**moira**](https://github.com/annatchijova/moira) — минимальный причинный cut детерминированной истории.
 - [**siberian**](https://github.com/annatchijova/siberian) — анализ следственной тишины и отсутствующих доказательств.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *archived*, интерактивное расследование Linux forensics.
-- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *private*, лаборатория hackathon и исследовательское пространство.
+- [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *private*, лаборатория project-sprint и исследовательское пространство.
 - [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — локальная дедупликация файлов, анализ визуального сходства и отслеживание происхождения для Linux.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — multi-language forensic repository governance engine.
 - [**forge-results**](https://github.com/annatchijova/forge-results) — *private* manifests, benchmarks и отчёты Forge.
@@ -117,7 +117,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**phylo**](https://github.com/annatchijova/phylo) — *private*, evolutionary code optimization с изолированными кандидатами, тестами и benchmarks.
 - [**phylo-google**](https://github.com/annatchijova/phylo-google) — *private*, линия PHYLO для платформы Google.
 - [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *private*, continuous-integration tooling для Stylometry.
-- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *private*, экспериментальное исследовательское и hackathon-пространство.
+- [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *private*, экспериментальное исследовательское и project-sprint-пространство.
 
 - [**crucible**](https://github.com/annatchijova/crucible) — компиляция agent skills в traceable contracts.
 - [**cuartel**](https://github.com/annatchijova/cuartel) — *private* MCP registry forensic tool fleet.
