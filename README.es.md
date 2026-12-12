@@ -8,7 +8,7 @@ Una de mis pasiones siempre fue la investigación; otra, la gastronomía de auto
 
 Toda la vida leí mucho, muchísimo, y siempre tuve buenas ideas, pero no era programadora. Eso cambió con los LLM: te ayudan con la sintaxis, pero no reemplazan el criterio humano. Son como buenos colegas que también pueden equivocarse. Mi primer trabajo lo hice con siete LLM distintos desde la web, poniéndolos a debatir por turnos —debates infinitos— para entender sus alineamientos y sesgos. Después descubrí las CLI y pasé a trabajar de forma híbrida: múltiples terminales y agentes, más algunos que seguían en la web.
 
-No quiero un equipo que me diga que todo está bien, y eso se ve en mis 92 skills, creadas con la metodología que aprendí en años de Ciencias Sociales, investigación, lógica, filosofía, semiótica y epistemología. No necesito resultados rápidos, inmediatos, descartables ni inseguros. Prefiero una metodología que me permita construir de forma coherente, por capas, sin dejar bugs sueltos "para después".
+No quiero un equipo que me diga que todo está bien, y eso se ve en mis 95 skills, creadas con la metodología que aprendí en años de Ciencias Sociales, investigación, lógica, filosofía, semiótica y epistemología. No necesito resultados rápidos, inmediatos, descartables ni inseguros. Prefiero una metodología que me permita construir de forma coherente, por capas, sin dejar bugs sueltos "para después".
 
 Además de investigar temas de derechos humanos y derechos no humanos, soy investigadora independiente en seguridad e inteligencia artificial: investigación de vulnerabilidades, DFIR, sistemas agénticos, OSINT/HUMINT y arquitecturas de seguridad verificables.
 
@@ -106,7 +106,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**siberian**](https://github.com/annatchijova/siberian) — Modela el silencio investigativo como cobertura: qué evidencia debería haber producido un alcance de recolección, qué falta, qué es incierto y qué quedó fuera de alcance.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archivado.* Investigación jugable de forense Linux en diez niveles: filesystem, permisos, procesos, logs, sockets, timelines, auditd y escalada de privilegios.
 - [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Privado.* Laboratorio de project-sprint y espacio de investigación.
-- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Deduplicación local de archivos, análisis de similitud visual y seguimiento de procedencia para Linux.
+- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Ayuda a personas afectadas por violencia de género o digital a organizar una colección privada de evidencia sin reabrir material angustiante: inventario de solo lectura, extracción local de texto y un traspaso de revisión privado para un abogado.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Privado.* Línea complementaria de ANNACONDA para análisis de casos y flujos de investigación centrados en evidencia.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Privado.* Recursos curados de ciberseguridad argentina.
 - [**logs**](https://github.com/annatchijova/logs) — *Privado.* Trazas operativas y artefactos relacionados.
@@ -114,12 +114,15 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 ### Criptografía y registros verificables
 
 - [**digital-legacy**](https://github.com/annatchijova/digital-legacy) — *Privado.* Antecesor de CONTINUUM: archivos personales cifrados, legado digital y acceso gobernado a los registros.
-- [**audit-chain**](https://github.com/annatchijova/audit-chain) — *Privado.* Registros append-only en C, Java y Rust comparados, con cadenas SHA-256 para detectar modificación, inserción, borrado o reordenamiento.
+- [**audit-chain**](https://github.com/annatchijova/audit-chain) — Registros append-only en C, Java y Rust comparados, con cadenas SHA-256 para detectar modificación, inserción, borrado o reordenamiento.
+- [**fracture-comercial**](https://github.com/annatchijova/fracture-comercial) — *Privado.* Fork comercial de FRACTURE con licencia propietaria separada; el motor OSS sigue siendo Apache 2.0.
+- [**fracture-frontend**](https://github.com/annatchijova/fracture-frontend) — *Privado.* Reconocimiento de frontend e investigación de diseño para FRACTURE, basada en mediciones contra el motor en vivo.
 - [**durin**](https://github.com/annatchijova/durin) — Operaciones de pagos a proveedores: procesamiento de facturas, detección de duplicados, resolución de anomalías, aplicación de políticas, lotes de pago e informes operativos.
 - [**vertice**](https://github.com/annatchijova/vertice) — Tesorería inteligente para ARGt y BRAt sobre Arbitrum, con revisión de facturas, detección de anomalías, preparación de lotes de pago y evidencia on-chain verificable de forma independiente.
 - [**the-black-ledger**](https://github.com/annatchijova/the-black-ledger) — Libro de gastos compartidos auditable: unidades enteras mínimas, conversión de moneda racional con redondeo half-even, un registro de eventos encadenado por hash y serialización canónica; los saldos se derivan solo de eventos validados, y las señales narrativas observan sin modificarlos.
 - [**veridra**](https://github.com/annatchijova/veridra) — Verificador de afirmaciones de pago en Monad: contrasta transacciones con evidencia de la cadena y registra adjudicaciones deterministas.
 - [**muster**](https://github.com/annatchijova/muster) — Mercado on-chain con colateral para reservar capacidad de respuesta a incidentes, transferir reservas no utilizadas y hacer cumplir plazos y resolución de disputas.
+- [**rift**](https://github.com/annatchijova/rift) — Capa de estado on-chain para activos del mundo real tokenizados en Cardano: los protocolos financieros chequean si un activo está `ACTIVE` antes de actuar, y el validador bloquea la operación tras una determinación autorizada confirmada.
 - [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — Investigación en español sobre los fundamentos criptográficos, matemáticos, legales y de identidad experta de la atestación forense de conocimiento cero.
 
 ### Memoria, procedencia e historial de agentes
@@ -128,7 +131,6 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**mneme_memory_mcp**](https://github.com/annatchijova/mneme_memory_mcp) — *Privado.* Integración MCP que conecta la memoria de Mneme con flujos de agentes compatibles.
 - [**engram**](https://github.com/annatchijova/engram) — Superficie XR para inspeccionar procedencia, custodia y grants de autoridad de la memoria MNEME, recorridos causales, contrafactuales y exportaciones verificables de forma independiente.
 - [**raven-memory**](https://github.com/annatchijova/raven-memory) — Reemplaza la recuperación top-k plana por un campo de memoria adaptativo con refuerzo, olvido, contradicciones, resonancia, inhibición y consolidación. En su benchmark publicado obtiene recall@5 de 0,69 frente a 0,57–0,59 de top-k simple.
-- [**raven-memory_**](https://github.com/annatchijova/raven-memory_) — *Privado.* Continuación del desarrollo de Raven Memory.
 - [**remember-the-seasons**](https://github.com/annatchijova/remember-the-seasons) — Registra qué memorias se ofrecieron, usaron y reforzaron; sella comprobantes reproducibles y reconstruye estados pasados a partir del historial.
 - [**cronos**](https://github.com/annatchijova/cronos) — Registrador black-box para agentes: captura en el momento memorias recuperadas, herramientas llamadas, hipótesis consideradas o descartadas, evidencia y decisiones, y sella la traza en una cadena SHA-256.
 - [**stigmergy**](https://github.com/annatchijova/stigmergy) — Memoria multiagente descentralizada: coordinación mediante estado en CockroachDB, hash chains por nodo y un ledger Merkle encadenado, sin orquestador central ni LLM en la ruta de decisión.
@@ -139,7 +141,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**mutante_**](https://github.com/annatchijova/mutante_) — *Privado.* Línea complementaria de investigación de Mutante.
 - [**argos**](https://github.com/annatchijova/argos) — *Privado.* Analiza textos desde 11 marcos filosóficos y lingüísticos, con evidencia por marco y señales reproducibles basadas en reglas; la lectura semántica de Gemini queda en una capa separada.
 - [**wolf-and-cronos**](https://github.com/annatchijova/wolf-and-cronos) — Análisis de ingeniería social desde seis marcos con gate de corroboración y trazas CRONOS de hipótesis, evidencia, alternativas descartadas y decisiones.
-- [**corvus**](https://github.com/annatchijova/corvus) — *Privado.* Aplica seis marcos teóricos y baselines personales a conversaciones de Slack, y exige corroboración antes de escalar.
+- [**corvus**](https://github.com/annatchijova/corvus) — Aplica seis marcos teóricos y baselines personales a conversaciones de Slack, y exige corroboración antes de escalar.
 - [**gambit**](https://github.com/annatchijova/gambit) — Copiloto de negociación que expone señales de presión con lentes deterministas y una lectura semántica separada; el modo WATCH puede clasificar y preparar borradores, pero la decisión de enviar sigue siendo de la persona.
 - [**discordia**](https://github.com/annatchijova/discordia) — Experimento reproducible de autonomía acotada: tres módulos de convicción razonan sobre un mismo micromundo, y las contradicciones activan coerción mecánica y un registro persistente de incompatibilidades.
 - [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Corpus de investigación sobre el reward hacking como fenómeno sociotécnico desde las Ciencias Sociales: sistemas de referencia, la economía del esfuerzo y los límites de observación en agentes LLM — preguntando si medimos cuánto reward hacking ocurre o cuánto somos capaces de reconocer.
@@ -163,13 +165,14 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — Archivo personal de informes de investigación escritos con asistencia de IA a partir de preguntas, prompts y decisiones editoriales de Anna Tchijova.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *Privado.* Skills de comunicación e investigación, separadas de la colección pública de skills de ingeniería.
+- [**habilidades**](https://github.com/annatchijova/habilidades) — *Privado.* Traducción al español del contenido metodológico de mis 93 skills, excluyendo deliberadamente la carpeta `red-team/` y el frontmatter de triggers de cada skill — solo la metodología, para profundizar.
 
 ### Personas, coordinación y beneficio social
 
 - [**compass**](https://github.com/annatchijova/compass) — Exploración vocacional abductiva: mantiene hipótesis rivales, propone experimentos en el mundo real y solo actualiza sus índices sellados con evidencia validada por la persona. No es un veredicto de personalidad.
 - [**impetu**](https://github.com/annatchijova/impetu) — *Privado.* Agente proactivo para personas autistas y con TDAH: acuerda un próximo paso según la energía disponible, usa Gmail y Calendar, mantiene memoria y vuelve con seguimientos programados.
 - [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *Privado.* Un espacio seguro y de baja carga cognitiva para practicar trámites digitales antes de enfrentarlos de verdad, acompañado por IA — para personas que se bloquean ante una tarea digital por carga cognitiva o funciones ejecutivas, no por falta de conocimiento.
-- [**lifeline**](https://github.com/annatchijova/lifeline) — *Privado.* Coordinación humanitaria: valida restricciones y procedencia de pedidos, recursos, rutas y refugios, genera propuestas de despacho inspeccionables y registra aprobaciones humanas.
+- [**lifeline**](https://github.com/annatchijova/lifeline) — Coordinación humanitaria: valida restricciones y procedencia de pedidos, recursos, rutas y refugios, genera propuestas de despacho inspeccionables y registra aprobaciones humanas.
 - [**puente**](https://github.com/annatchijova/puente) — Registro clínico hospitalario compartido con traducción bidireccional entre pacientes y profesionales, explicaciones ancladas en fuentes, evidencia trazable y notas revisadas por humanos.
 - [**aporia**](https://github.com/annatchijova/aporia) — *Privado.* Convierte preferencias, disponibilidad, presupuestos y restricciones de un grupo en un plan compartido viable; si no hay ninguno, identifica los cambios mínimos que lo harían posible.
 - [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *Privado.* Monitoreo de lecturas hidrológicas que detecta contradicciones entre sensores, con trazabilidad y alertas, aplicado a la prevención de inundaciones.
@@ -186,10 +189,16 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**rebound**](https://github.com/annatchijova/rebound) — Concepto de navegación interior con sonar biomimético para la orientación de personas con discapacidad visual.
 - [**splapground**](https://github.com/annatchijova/splapground) — *Privado.* Concepto de juego de realidad mixta sentado para Meta Quest.
 
+### Juegos e inteligencia competitiva
+
+- [**niven**](https://github.com/annatchijova/niven) — Plataforma de inteligencia competitiva para cuerpos técnicos de VALORANT: distingue explicaciones rivales de un patrón observado —debilidad explotable, preservación de recursos, señalización deliberada o ruido— en lugar de reportar qué pasó. Nivel 1 completo, nivel 2 en progreso.
+
 ### Otros
 
 - [**pichon**](https://github.com/annatchijova/pichon) — Sistema satírico de teorías conspirativas basado en MaxSAT que muestra cómo una doctrina irrefutable descarta hechos para preservar su conclusión.
+- [**perimetro-reproducible**](https://github.com/annatchijova/perimetro-reproducible) — Mapa reproducible e imprimible de un radio de exclusión judicial a partir de una dirección o coordenadas, con distancia de Haversine, un margen de incertidumbre explícito y ABSTAIN cuando el margen toca el límite. Construido porque pedirlo por escrito tardó más que construirlo.
+- [**resarcimiento-reproducible**](https://github.com/annatchijova/resarcimiento-reproducible) — *Privado.* Herramienta de apoyo para preparar, junto con un abogado, un anexo estructurado de daño civil. No presenta reclamos, no califica jurídicamente nada y no determina montos indemnizatorios; separa siempre lo documentado de lo estimado, y registra el daño incluso sin constancia médica cuando no pudo obtenerse.
 
 ### Skills para agentes
 
-- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 92 skills para agentes de programación, cada una con disparadores y un método práctico. Convierten investigación abductiva, epistemología, seguridad, forense e ingeniería en procedimientos reutilizables.
+- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 95 skills para agentes de programación, cada una con disparadores y un método práctico, más una colección separada `red-team/` de 79 skills de evaluación de seguridad reescritas con metodología propia. Convierten investigación abductiva, epistemología, seguridad, forense e ingeniería en procedimientos reutilizables.
