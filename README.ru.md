@@ -63,6 +63,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**vigia-cases**](https://github.com/annatchijova/vigia-cases) — воспроизводимый DFIR benchmark с ground truth и ATT&CK mapping.
 - [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — техническое учебное руководство на испанском по *Dynamic Incident Response: A Framework for Security Teams* Джошуа Райта, при участии Райана Чапмана, Меган Родди-Фонсека и Дина Парсонса. Это не перевод книги, а самостоятельный технический синтез по главам; каждый файл указывает точный источник, который он обобщает.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — ограниченная adversary validation с воспроизводимыми доказательствами.
+- [**testdev-picanthon**](https://github.com/annatchijova/testdev-picanthon) — *private*, VERDANT, магазин редких растений на Bagisto; я сделала backend и методологию Red Team / Purple Team; форк [0xnotwired/testdev-picanthon](https://github.com/0xnotwired/testdev-picanthon).
 - [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *private* forensic MR audit skill для GitLab Orbit.
 - [**moira**](https://github.com/annatchijova/moira) — минимальный причинный cut детерминированной истории.
 - [**siberian**](https://github.com/annatchijova/siberian) — анализ следственной тишины и отсутствующих доказательств.
