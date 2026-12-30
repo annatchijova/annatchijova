@@ -52,10 +52,6 @@ Formalizes forensic intent analysis as an executable deterministic system. It co
 
 An active-investigation agent that keeps a case's evidence, authority and continuity intact under time pressure. The AI proposes, and a deterministic engine decides and seals every verdict before any model is called — SHA-256 receipts, no float in the decision path, and an independent standard-library verifier. Reported is not verified: it separates work that was assigned, reported done and independently verified, and never silently expands a mandate. Built with Meta's Muse Spark and SAM 3.1 for the Meta Global AI Developer project-sprint; live showcase at [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
 
-### [JANUS](https://github.com/annatchijova/janus) · private repo, preparing launch for SMBs
-
-An adversarial social engineering simulator that measures how people make decisions under contextual uncertainty, not whether they clicked. It treats overreaction and credulity as symmetric failures, records decision processes across benign, malicious and ambiguous cases, and produces individual and organizational reports.
-
 ### [ANNACONDA](https://github.com/annatchijova/annaconda)
 
 Extends forensic investigation to endpoint and fleet acquisition: bounded evidence collection through Velociraptor and telemetry, normalized evidence windows, manifests and chain of custody. The live system runs a fleet of Google ADK agents: agents investigate and delegate, while deterministic code seals and adjudicates the window before any model narrates it.

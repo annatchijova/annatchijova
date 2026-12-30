@@ -101,7 +101,6 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**mneme_memory_mcp**](https://github.com/annatchijova/mneme_memory_mcp) — *private*, MCP integration Mneme.
 
 ### Adversarial AI и решения высокого риска
-- [**janus**](https://github.com/annatchijova/janus) — *private*, симулятор adversarial social engineering для решений в условиях контекстной неопределённости.
 - [**mutante_**](https://github.com/annatchijova/mutante_) — *private*, companion research line for Mutante.
 
 - [**mutante**](https://github.com/annatchijova/mutante) — adversarial LLM evaluation.

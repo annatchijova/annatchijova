@@ -52,10 +52,6 @@ Formaliza el análisis de intención forense como un sistema determinista ejecut
 
 Un agente de investigación activa que mantiene intactas la evidencia, la autoridad y la continuidad de un caso bajo presión de tiempo. La IA propone, y un motor determinista decide y sella cada veredicto antes de llamar a ningún modelo — recibos SHA-256, sin coma flotante en la ruta de decisión, y un verificador independiente de biblioteca estándar. Lo reportado no está verificado: separa el trabajo asignado, el reportado como hecho y el verificado de forma independiente, y nunca amplía un mandato en silencio. Construido con Muse Spark y SAM 3.1 de Meta para el Meta Global AI Developer project-sprint; showcase en vivo en [krakadyl-live.vercel.app](https://krakadyl-live.vercel.app).
 
-### [JANUS](https://github.com/annatchijova/janus) · repositorio privado, en preparación para pymes
-
-Simulador adversarial de ingeniería social que mide cómo las personas toman decisiones bajo incertidumbre contextual, no si hicieron clic. Trata la sobrerreacción y la credulidad como fallas simétricas, registra procesos de decisión ante casos benignos, maliciosos y ambiguos, y genera informes individuales y organizacionales.
-
 ### [ANNACONDA](https://github.com/annatchijova/annaconda)
 
 Extiende la investigación forense a la adquisición en endpoints y flotas: recolección de evidencia acotada mediante Velociraptor y telemetría, ventanas de evidencia normalizadas, manifiestos y cadena de custodia. El sistema en vivo usa una flota de agentes Google ADK: los agentes investigan y delegan, mientras código determinista sella y adjudica la ventana antes de que un modelo la narre.
