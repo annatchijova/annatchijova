@@ -64,6 +64,14 @@ Atestación forense con conocimiento cero (ZK) sobre Midnight: el veredicto se v
 
 Gate de identidad forense para pipelines de GitLab. Siete núcleos forenses independientes comparan un commit con la línea de base conductual y estilística de la persona o el LLM que figura como autor —patrones de comportamiento, entropía, semiótica, cambios léxicos y de registro, cronobiología, atomicidad del commit y huellas sintácticas— y producen resultados deterministas PASS / WARN / REQUIRE_REVIEW / BLOCK con aritmética racional exacta.
 
+### [JANUS](https://github.com/annatchijova/janus)
+
+Simulador adversarial de ingeniería social que mide cómo una persona maneja decisiones bajo incertidumbre contextual, en vez de puntuar si "cayó" en un intento de phishing. Diseña explícitamente para perfiles cognitivos neurodivergentes —interpretación literal, carga de función ejecutiva, ceguera a la ausencia— y los trata como patrones que los atacantes explotan, no como déficits del usuario a penalizar. La observabilidad conductual y el informe forense determinista son parte de la simulación misma, y el producto es el informe organizacional, no un ranking individual. No es entrenamiento de clics ni un evaluador binario de aprobado y desaprobado.
+
+### [PHOTO CUSTODIAN](https://github.com/annatchijova/photo-custodian)
+
+Ayuda a personas afectadas por violencia de género o digital a organizar una colección privada de evidencia potencial sin tener que reabrir una y otra vez material angustiante. Inventaría los archivos en solo lectura, extrae texto buscable con herramientas locales y permite ubicar referencias sin mostrar los medios ni los fragmentos por defecto. La persona controla qué se escanea, qué modelo —si alguno— recibe contenido y qué se comparte: Ollama local es opcional y OpenAI es una activación explícita. La salida del modelo es una pista no verificada, nunca un hecho probado ni una conclusión legal, y la entrega preparada para un abogado es un índice de revisión privada que declara sus propios huecos de cobertura en vez de presentarse como un informe completo.
+
 ### [PHYLO-Google](https://github.com/annatchijova/phylo-google) · código privado, disponible a pedido
 
 La línea de PHYLO para la plataforma de Google. En este sistema evolutivo de optimización de código, el modelo propone mutaciones, sandboxes aislados (Pyodide/WASM y V8) ejecutan los candidatos, y pruebas y benchmarks seleccionan los cambios. Un Evolution Bundle firmado, verificable offline, registra la línea de base, las mutaciones, el candidato ganador y las mediciones.
@@ -96,14 +104,13 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**forge**](https://github.com/annatchijova/forge) — *Privado.* Runtime local, de solo lectura, para auditorías reproducibles de repositorios: analizadores especializados con contratos explícitos, evidencia e hipótesis descartadas conservadas y hallazgos sellados para CLI, Python y MCP.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — Línea multilenguaje de Forge, con auditoría multiagente y abstención explícita cuando el alcance no permite sostener una conclusión.
 - [**forge-results**](https://github.com/annatchijova/forge-results) — *Privado.* Manifests, benchmarks e informes por ejecución, separados del runtime para mantener atribución y reproducibilidad.
-- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *Privado.* Análisis de intención en merge requests: núcleos forenses independientes examinan payloads ofuscados, manipulación e ingeniería social, y exigen corroboración antes de presentar el resultado sellado a quienes revisan.
+- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — Análisis de intención en merge requests: núcleos forenses independientes examinan payloads ofuscados, manipulación e ingeniería social, y exigen corroboración antes de presentar el resultado sellado a quienes revisan.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — Cada validación adversarial acotada vincula un cambio observable en el objetivo con una falla de control y con la telemetría defensiva que lo registra.
 - [**testdev-picanthon**](https://github.com/annatchijova/testdev-picanthon) — *Privado.* VERDANT, una tienda de plantas raras sobre Bagisto (catálogo, búsqueda, carrito, checkout, pedidos, cupones, reseñas, panel de administración). Hice el backend y la metodología de seguridad Red Team / Purple Team; fork de [0xnotwired/testdev-picanthon](https://github.com/0xnotwired/testdev-picanthon).
 - [**moira**](https://github.com/annatchijova/moira) — Encuentra con aritmética racional exacta el corte causal mínimo de un historial determinista: qué transiciones se pueden quitar para cambiar el resultado.
 - [**siberian**](https://github.com/annatchijova/siberian) — Modela el silencio investigativo como cobertura: qué evidencia debería haber producido un alcance de recolección, qué falta, qué es incierto y qué quedó fuera de alcance.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *Archivado.* Investigación jugable de forense Linux en diez niveles: filesystem, permisos, procesos, logs, sockets, timelines, auditd y escalada de privilegios.
 - [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *Privado.* Laboratorio de project-sprint y espacio de investigación.
-- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Ayuda a personas afectadas por violencia de género o digital a organizar una colección privada de evidencia sin reabrir material angustiante: inventario de solo lectura, extracción local de texto y un traspaso de revisión privado para un abogado.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *Privado.* Línea complementaria de ANNACONDA para análisis de casos y flujos de investigación centrados en evidencia.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *Privado.* Recursos curados de ciberseguridad argentina.
 - [**logs**](https://github.com/annatchijova/logs) — *Privado.* Trazas operativas y artefactos relacionados.
@@ -121,6 +128,9 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**muster**](https://github.com/annatchijova/muster) — Mercado on-chain con colateral para reservar capacidad de respuesta a incidentes, transferir reservas no utilizadas y hacer cumplir plazos y resolución de disputas.
 - [**rift**](https://github.com/annatchijova/rift) — Capa de estado on-chain para activos del mundo real tokenizados en Cardano: los protocolos financieros chequean si un activo está `ACTIVE` antes de actuar, y el validador bloquea la operación tras una determinación autorizada confirmada.
 - [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — Investigación en español sobre los fundamentos criptográficos, matemáticos, legales y de identidad experta de la atestación forense de conocimiento cero.
+- [**kryptos-k4**](https://github.com/annatchijova/kryptos-k4) — *Privado.* Criptoanálisis independiente de Kryptos K4 junto a Aleksei Voronoi: experimentos reproducibles sobre métodos de cifrado y claves candidatas, más un registro de contra qué se probó cada afirmación de método y qué quedó descartado.
+- [**MORROW**](https://github.com/annatchijova/MORROW) — *Privado.* Protocolo de compromiso y revelación para preguntas cuya respuesta llega después: se publica la pregunta y un compromiso criptográfico a una predicción oculta, se registran las respuestas y recién entonces se prueba que la predicción no fue reescrita una vez conocido el resultado.
+- [**PALINODE**](https://github.com/annatchijova/PALINODE) — *Privado.* Un lenguaje reversible, mínimo y orientado a líneas: cada cambio sobre una frase recordada se escribe en una traza determinista encadenada por hash, con los datos inversos suficientes para reconstruir el texto anterior exactamente. Su afirmación — un borrado puede ser real sin fingir que lo borrado nunca existió.
 
 ### Memoria, procedencia e historial de agentes
 
@@ -144,6 +154,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**reward-hacking-social**](https://github.com/annatchijova/reward-hacking-social) — Corpus de investigación sobre el reward hacking como fenómeno sociotécnico desde las Ciencias Sociales: sistemas de referencia, la economía del esfuerzo y los límites de observación en agentes LLM — preguntando si medimos cuánto reward hacking ocurre o cuánto somos capaces de reconocer.
 - [**ariadne**](https://github.com/annatchijova/ariadne) — Gobierna decisiones de ML de alto riesgo: las señales GraphSAGE para AML deben corroborarse con reglas deterministas, y las decisiones se sellan y se vinculan al linaje de modelo y datos en DataHub.
 - [**fintech**](https://github.com/annatchijova/fintech) — *Privado.* Triage determinista de alertas AML que las ordena por riesgo y pérdida esperada, en vez de heredar la severidad que asignó un scanner.
+- [**membrete**](https://github.com/annatchijova/membrete) — *Privado.* Benchmark reproducible de sesgo de autoridad en auditorías de documentos por LLM: presenta la misma evidencia sintética con encuadre de autoridad alta, neutra y baja, y mide si las conclusiones cambian cuando lo único que cambia es el autor aparente.
 
 ### Herramientas para desarrollo
 
@@ -157,21 +168,22 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**stylometry-ci**](https://github.com/annatchijova/stylometry-ci) — *Privado.* Herramientas de integración continua para el proyecto Stylometry.
 - [**phylo**](https://github.com/annatchijova/phylo) — *Privado.* Optimización evolutiva de código: un LLM propone mutaciones, candidatos aislados corren pruebas y benchmarks, y un bundle firmado vuelve reproducible el cambio ganador.
 - [**the-ugly-sweater-lab**](https://github.com/annatchijova/the-ugly-sweater-lab) — *Privado.* Espacio experimental de investigación y project-sprint.
+- [**triad**](https://github.com/annatchijova/triad) — *Privado.* El bucle abductivo de Peirce impuesto como sistema de tipos en vez de descrito en prosa: `induct()` falla si la hipótesis no lleva una predicción, así que una explicación sin consecuencia verificable directamente no se puede ejecutar. Escrito de forma autónoma por Claude.
 
 ### Investigación y documentación
 
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — Archivo personal de informes de investigación escritos con asistencia de IA a partir de preguntas, prompts y decisiones editoriales de Anna Tchijova.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *Privado.* Skills de comunicación e investigación, separadas de la colección pública de skills de ingeniería.
-- [**habilidades**](https://github.com/annatchijova/habilidades) — *Privado.* Traducción al español del contenido metodológico de mis 93 skills, excluyendo deliberadamente la carpeta `red-team/` y el frontmatter de triggers de cada skill — solo la metodología, para profundizar.
+- [**habilidades**](https://github.com/annatchijova/habilidades) — *Privado.* Traducción al español del contenido metodológico de mis 95 skills, excluyendo deliberadamente la carpeta `red-team/` y el frontmatter de triggers de cada skill — solo la metodología, para profundizar.
 
 ### Personas, coordinación y beneficio social
 
 - [**compass**](https://github.com/annatchijova/compass) — Exploración vocacional abductiva: mantiene hipótesis rivales, propone experimentos en el mundo real y solo actualiza sus índices sellados con evidencia validada por la persona. No es un veredicto de personalidad.
-- [**impetu**](https://github.com/annatchijova/impetu) — *Privado.* Agente proactivo para personas autistas y con TDAH: acuerda un próximo paso según la energía disponible, usa Gmail y Calendar, mantiene memoria y vuelve con seguimientos programados.
+- [**impetu**](https://github.com/annatchijova/impetu) — Agente proactivo para personas autistas y con TDAH: acuerda un próximo paso según la energía disponible, usa Gmail y Calendar, mantiene memoria y vuelve con seguimientos programados.
 - [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *Privado.* Un espacio seguro y de baja carga cognitiva para practicar trámites digitales antes de enfrentarlos de verdad, acompañado por IA — para personas que se bloquean ante una tarea digital por carga cognitiva o funciones ejecutivas, no por falta de conocimiento.
 - [**lifeline**](https://github.com/annatchijova/lifeline) — Coordinación humanitaria: valida restricciones y procedencia de pedidos, recursos, rutas y refugios, genera propuestas de despacho inspeccionables y registra aprobaciones humanas.
 - [**puente**](https://github.com/annatchijova/puente) — Registro clínico hospitalario compartido con traducción bidireccional entre pacientes y profesionales, explicaciones ancladas en fuentes, evidencia trazable y notas revisadas por humanos.
-- [**aporia**](https://github.com/annatchijova/aporia) — *Privado.* Convierte preferencias, disponibilidad, presupuestos y restricciones de un grupo en un plan compartido viable; si no hay ninguno, identifica los cambios mínimos que lo harían posible.
+- [**aporia**](https://github.com/annatchijova/aporia) — Convierte preferencias, disponibilidad, presupuestos y restricciones de un grupo en un plan compartido viable; si no hay ninguno, identifica los cambios mínimos que lo harían posible.
 - [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *Privado.* Monitoreo de lecturas hidrológicas que detecta contradicciones entre sensores, con trazabilidad y alertas, aplicado a la prevención de inundaciones.
 - [**mise**](https://github.com/annatchijova/mise) — App MCP determinista para despensa, vencimientos, planificación de comidas, sesiones de cocina reanudables, sustituciones y listas de compras.
 - [**nexo**](https://github.com/annatchijova/nexo) — Casos de derechos digitales en Argentina: separa evidencia fuente, afirmaciones, hechos derivados, inferencias acotadas, reclamos legales y acciones posibles; prepara solicitudes, pero no las presenta.
@@ -185,6 +197,7 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**sonya**](https://github.com/annatchijova/sonya) — *Privado.* Notaría de medios generativos: audita el prompt, genera e inspecciona un asset, aplica correcciones y sella prompt, salida, corrección y veredicto.
 - [**rebound**](https://github.com/annatchijova/rebound) — Concepto de navegación interior con sonar biomimético para la orientación de personas con discapacidad visual.
 - [**splapground**](https://github.com/annatchijova/splapground) — *Privado.* Concepto de juego de realidad mixta sentado para Meta Quest.
+- [**tres-experiencias-para-pensar**](https://github.com/annatchijova/tres-experiencias-para-pensar) — Tres piezas interactivas que plantean un problema, muestran la evidencia que tienen y dejan la conclusión a quien entra. Un solo archivo HTML cada una: sin red, sin cuenta, sin seguimiento, sin build para quien la visita.
 
 ### Juegos e inteligencia competitiva
 
@@ -195,7 +208,11 @@ Los repositorios están agrupados por área. Los repositorios públicos se puede
 - [**pichon**](https://github.com/annatchijova/pichon) — Sistema satírico de teorías conspirativas basado en MaxSAT que muestra cómo una doctrina irrefutable descarta hechos para preservar su conclusión.
 - [**perimetro-reproducible**](https://github.com/annatchijova/perimetro-reproducible) — Mapa reproducible e imprimible de un radio de exclusión judicial a partir de una dirección o coordenadas, con distancia de Haversine, un margen de incertidumbre explícito y ABSTAIN cuando el margen toca el límite. Construido porque pedirlo por escrito tardó más que construirlo.
 - [**resarcimiento-reproducible**](https://github.com/annatchijova/resarcimiento-reproducible) — *Privado.* Herramienta de apoyo para preparar, junto con un abogado, un anexo estructurado de daño civil. No presenta reclamos, no califica jurídicamente nada y no determina montos indemnizatorios; separa siempre lo documentado de lo estimado, y registra el daño incluso sin constancia médica cuando no pudo obtenerse.
+- [**SEREIN-ATLAS**](https://github.com/annatchijova/SEREIN-ATLAS) — *Privado.* Partes meteorológicos deterministas para lugares imaginarios: la misma semilla, versión e índice de informe producen siempre el mismo lugar, cielo, viento, precipitación, anomalía y nota de campo. Un instrumento de bolsillo para volver legible el clima ficticio, no un simulador.
+- [**xenoflora**](https://github.com/annatchijova/xenoflora) — *Privado.* Guía de campo de plantas que no existen: una semilla devuelve nombre binomial, hábitat, forma de hoja, comportamiento floral, un hecho inexplicado y un bosquejo ASCII, de forma reproducible. Escrito de punta a punta por Claude Code sin intervención humana.
+- [**MURMURATION**](https://github.com/annatchijova/MURMURATION) — *Privado.* Bandada sin dependencias sobre una grilla entera toroidal, ocho direcciones y nada de punto flotante: reglas locales simples producen un movimiento que parece coordinado aunque ningún pájaro conoce la forma de la bandada. Deliberadamente un juguete.
+- [**anna-poesia**](https://github.com/annatchijova/anna-poesia) — *Privado.* Poemas y cuentos.
 
 ### Skills para agentes
 
-- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 95 skills para agentes de programación, cada una con disparadores y un método práctico, más una colección separada `red-team/` de 79 skills de evaluación de seguridad reescritas con metodología propia. Convierten investigación abductiva, epistemología, seguridad, forense e ingeniería en procedimientos reutilizables.
+- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 95 skills para agentes de programación, cada una con disparadores y un método práctico, más una colección separada `red-team/` de 107 skills de evaluación de seguridad reescritas con metodología propia. Convierten investigación abductiva, epistemología, seguridad, forense e ingeniería en procedimientos reutilizables.

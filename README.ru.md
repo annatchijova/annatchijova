@@ -42,6 +42,14 @@ Zero-knowledge attestation судебно-криминалистических �
 
 Судебно-криминалистический identity gate для GitLab pipelines. Независимые ядра сравнивают commit с поведенческой и стилистической базой автора и выдают детерминированные PASS / WARN / REQUIRE_REVIEW / BLOCK.
 
+### [JANUS](https://github.com/annatchijova/janus)
+
+Состязательный симулятор социальной инженерии: измеряет, как человек принимает решения в условиях контекстной неопределённости, а не то, «попался» ли он на фишинг. Явно проектируется под нейроотличные когнитивные профили — буквальное понимание, нагрузка на исполнительные функции, слепота к отсутствию — и рассматривает их как паттерны, которые эксплуатируют атакующие, а не как недостатки пользователя. Поведенческая наблюдаемость и детерминированный отчёт встроены в саму симуляцию, а продукт — организационный отчёт, а не индивидуальный рейтинг.
+
+### [PHOTO CUSTODIAN](https://github.com/annatchijova/photo-custodian)
+
+Помогает пострадавшим от гендерного и цифрового насилия собрать приватную коллекцию возможных доказательств, не открывая травматичный материал снова и снова. Инвентаризация файлов только на чтение, извлечение искомого текста локальными средствами, поиск по ссылкам без показа медиа и фрагментов по умолчанию. Человек сам решает, что сканируется, какая модель — если вообще — получает содержимое и что передаётся: локальная Ollama опциональна, OpenAI включается явно. Вывод модели — непроверенная зацепка, а не установленный факт и не юридический вывод; материал для адвоката — приватный индекс для проверки, который сам указывает пробелы в охвате.
+
 ### Прикладная криптография: CONTINUUM · PROOF · VELO
 
 Исследовательская линия о том, как сделать решения, доказательства и чувствительные состояния независимо проверяемыми без лишнего раскрытия данных.
@@ -64,12 +72,11 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**dynamic-incident-response-es**](https://github.com/annatchijova/dynamic-incident-response-es) — техническое учебное руководство на испанском по *Dynamic Incident Response: A Framework for Security Teams* Джошуа Райта, при участии Райана Чапмана, Меган Родди-Фонсека и Дина Парсонса. Это не перевод книги, а самостоятельный технический синтез по главам; каждый файл указывает точный источник, который он обобщает.
 - [**pancito-red-team**](https://github.com/annatchijova/pancito-red-team) — ограниченная adversary validation с воспроизводимыми доказательствами.
 - [**testdev-picanthon**](https://github.com/annatchijova/testdev-picanthon) — *private*, VERDANT, магазин редких растений на Bagisto; я сделала backend и методологию Red Team / Purple Team; форк [0xnotwired/testdev-picanthon](https://github.com/0xnotwired/testdev-picanthon).
-- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — *private* forensic MR audit skill для GitLab Orbit.
+- [**orbit-guardian**](https://github.com/annatchijova/orbit-guardian) — forensic MR audit skill для GitLab Orbit.
 - [**moira**](https://github.com/annatchijova/moira) — минимальный причинный cut детерминированной истории.
 - [**siberian**](https://github.com/annatchijova/siberian) — анализ следственной тишины и отсутствующих доказательств.
 - [**sudo-su**](https://github.com/annatchijova/sudo-su) — *archived*, интерактивное расследование Linux forensics.
 - [**avalanche-hackatwin-lab**](https://github.com/annatchijova/avalanche-hackatwin-lab) — *private*, лаборатория project-sprint и исследовательское пространство.
-- [**photo-custodian**](https://github.com/annatchijova/photo-custodian) — Помогает людям, пострадавшим от гендерного или цифрового насилия, организовать приватную коллекцию доказательств без повторного открытия травмирующих материалов: инвентаризация только для чтения, локальное извлечение текста и приватная передача материалов адвокату.
 - [**forge-improved**](https://github.com/annatchijova/forge-improved) — multi-language forensic repository governance engine.
 - [**forge-results**](https://github.com/annatchijova/forge-results) — *private* manifests, benchmarks и отчёты Forge.
 - [**annacondaa**](https://github.com/annatchijova/annacondaa) — *private*, companion line ANNACONDA.
@@ -83,12 +90,16 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**zk-criptografia**](https://github.com/annatchijova/zk-criptografia) — публичная испаноязычная база знаний о zero-knowledge cryptography и судебно-криминалистической аттестации.
 - [**audit-chain**](https://github.com/annatchijova/audit-chain) — append-only logs и SHA-256 chains в C, Java и Rust.
 - [**fracture-comercial**](https://github.com/annatchijova/fracture-comercial) — *private*, коммерческий форк FRACTURE под отдельной проприетарной лицензией.
+- [**fracture-frontend**](https://github.com/annatchijova/fracture-frontend) — *private*, исследование фронтенда и дизайна для FRACTURE, на основе измерений против живого движка.
 - [**rift**](https://github.com/annatchijova/rift) — on-chain слой состояния для токенизированных реальных активов на Cardano.
 - [**the-black-ledger**](https://github.com/annatchijova/the-black-ledger) — проверяемый ledger общих расходов.
 - [**durin**](https://github.com/annatchijova/durin) — операции платежей поставщикам: обработка счетов, обнаружение дубликатов и аномалий, применение политик и платёжные batches.
 - [**vertice**](https://github.com/annatchijova/vertice) — интеллектуальное казначейство для ARGt и BRAt на Arbitrum, с проверкой счетов, обнаружением аномалий и независимой проверкой on-chain evidence.
 - [**veridra**](https://github.com/annatchijova/veridra) — on-chain payment verification на Monad.
 - [**muster**](https://github.com/annatchijova/muster) — on-chain рынок будущей capacity специалистов.
+- [**kryptos-k4**](https://github.com/annatchijova/kryptos-k4) — *private*, независимый криптоанализ Kryptos K4 совместно с Алексеем Вороновым: воспроизводимые эксперименты с методами шифрования и ключами-кандидатами, с журналом того, что именно проверялось и что было исключено.
+- [**MORROW**](https://github.com/annatchijova/MORROW) — *private*, протокол commit–reveal для вопросов, ответ на которые приходит позже: публикуется вопрос и криптографическое обязательство к скрытому прогнозу, затем фиксируются ответы и доказывается, что прогноз не переписали после того, как результат стал известен.
+- [**PALINODE**](https://github.com/annatchijova/PALINODE) — *private*, маленький строчно-ориентированный обратимый язык: каждое изменение запомненной фразы записывается в детерминированную хеш-цепочку с достаточными обратными данными, чтобы точно восстановить предыдущий текст. Удаление может быть настоящим, не притворяясь, что удалённого никогда не было.
 
 ### Память, происхождение и история агентов
 
@@ -112,6 +123,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**ariadne**](https://github.com/annatchijova/ariadne) — auditable AML verdicts в DataHub.
 - [**fintech**](https://github.com/annatchijova/fintech) — *private* детерминированный AML alert triage.
 - [**corvus**](https://github.com/annatchijova/corvus) — анализ разговоров Slack.
+- [**membrete**](https://github.com/annatchijova/membrete) — *private*, воспроизводимый бенчмарк предвзятости к авторитету при аудите документов языковыми моделями: одни и те же синтетические данные подаются с высоким, нейтральным и низким авторитетом, и измеряется, меняются ли выводы, когда меняется только предполагаемый автор.
 
 ### Инструменты разработки и исследовательская документация
 - [**forge**](https://github.com/annatchijova/forge) — *private*, локальный read-only runtime для воспроизводимых аудитов репозиториев.
@@ -129,9 +141,10 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**necromancer**](https://github.com/annatchijova/necromancer) — software archaeology для заброшенных проектов.
 - [**investigaciones**](https://github.com/annatchijova/investigaciones) — архив исследовательских отчётов, созданных с помощью ИИ.
 - [**skills-comunicacion**](https://github.com/annatchijova/skills-comunicacion) — *private*, skills по коммуникации и исследованию, отдельно от публичной коллекции инженерных skills.
-- [**habilidades**](https://github.com/annatchijova/habilidades) — *private*, перевод методологии 93 skills на испанский, только для личного изучения.
-- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 95 оригинальные skills для агентной разработки, плюс отдельная коллекция `red-team/` из 79 переработанных skills по оценке безопасности.
+- [**habilidades**](https://github.com/annatchijova/habilidades) — *private*, перевод методологии 95 skills на испанский, только для личного изучения.
+- [**SKILLS**](https://github.com/annatchijova/SKILLS) — 95 оригинальные skills для агентной разработки, плюс отдельная коллекция `red-team/` из 107 переработанных skills по оценке безопасности.
 - [**hackers-argentina**](https://github.com/annatchijova/hackers-argentina) — *private*, аргентинские ресурсы по кибербезопасности; доступ по разрешению.
+- [**triad**](https://github.com/annatchijova/triad) — *private*, абдуктивный цикл Пирса, закреплённый системой типов, а не прозой: `induct()` падает, если у гипотезы нет прогноза, поэтому объяснение без проверяемого следствия просто нельзя выполнить. Написано Claude автономно.
 
 ### Люди, координация и социальное благо
 - [**hivemind_tidal**](https://github.com/annatchijova/hivemind_tidal) — *private*, мониторинг гидрологических показаний и противоречий между сенсорами для предотвращения наводнений.
@@ -140,10 +153,10 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**sin-miedo**](https://github.com/annatchijova/sin-miedo) — *private*, безопасное пространство с низкой когнитивной нагрузкой для практики цифровых процедур.
 
 - [**compass**](https://github.com/annatchijova/compass) — abductive career discovery.
-- [**impetu**](https://github.com/annatchijova/impetu) — *private* proactive assistant для аутичных людей и людей с ADHD.
+- [**impetu**](https://github.com/annatchijova/impetu) — proactive assistant для аутичных людей и людей с ADHD.
 - [**lifeline**](https://github.com/annatchijova/lifeline) — inspectable humanitaria coordination.
 - [**puente**](https://github.com/annatchijova/puente) — общая больничная клиническая запись с двунаправленным переводом между пациентом и врачом, source-grounded explanations, traceable evidence и human review.
-- [**aporia**](https://github.com/annatchijova/aporia) — *private* совместное планирование с ограничениями группы.
+- [**aporia**](https://github.com/annatchijova/aporia) — совместное планирование с ограничениями группы.
 - [**mise**](https://github.com/annatchijova/mise) — детерминированный MCP-помощник для кухни и покупок.
 - [**nexo**](https://github.com/annatchijova/nexo) — verifiable digital-rights case graph.
 
@@ -154,6 +167,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**rebound**](https://github.com/annatchijova/rebound) — biomimetic echolocation для навигации незрячих.
 - [**splapground**](https://github.com/annatchijova/splapground) — *private* seated mixed-reality playground для Meta Quest.
 - [**sonya**](https://github.com/annatchijova/sonya) — *private* notarization pipeline для generative media.
+- [**tres-experiencias-para-pensar**](https://github.com/annatchijova/tres-experiencias-para-pensar) — три интерактивные работы: каждая ставит задачу, показывает имеющиеся свидетельства и оставляет вывод вошедшему. По одному HTML-файлу: без сети, без аккаунта, без слежения.
 
 ### Игры и конкурентная разведка
 
@@ -164,3 +178,7 @@ Zero-knowledge attestation судебно-криминалистических �
 - [**pichon**](https://github.com/annatchijova/pichon) — сатирическая MaxSAT-система о conspiracy theories, показывающая, как неопровержимая доктрина отбрасывает факты, чтобы сохранить вывод.
 - [**perimetro-reproducible**](https://github.com/annatchijova/perimetro-reproducible) — Воспроизводимая, печатаемая карта судебного периметра исключения по адресу или координатам, с расстоянием Хаверсина, явной границей неопределённости и ABSTAIN, когда граница касается предела. Создано потому, что письменный запрос об этом занял больше времени, чем сама разработка.
 - [**resarcimiento-reproducible**](https://github.com/annatchijova/resarcimiento-reproducible) — *private*, инструмент поддержки для подготовки, вместе с адвокатом, структурированного приложения о гражданском вреде; не подаёт иски и не определяет суммы возмещения.
+- [**SEREIN-ATLAS**](https://github.com/annatchijova/SEREIN-ATLAS) — *private*, детерминированные метеосводки для вымышленных мест: одно и то же зерно, версия и номер выпуска всегда дают одно и то же место, небо, ветер, осадки, аномалию и полевую заметку. Карманный инструмент, а не симулятор.
+- [**xenoflora**](https://github.com/annatchijova/xenoflora) — *private*, полевой определитель несуществующих растений: по зерну возвращает биномиальное название, местообитание, форму листа, поведение цветка, один необъяснённый факт и ASCII-набросок. Написано Claude Code от начала до конца без участия человека.
+- [**MURMURATION**](https://github.com/annatchijova/MURMURATION) — *private*, стая без зависимостей на тороидальной целочисленной сетке, восемь направлений, без чисел с плавающей точкой: простые локальные правила дают движение, которое выглядит согласованным, хотя ни одна птица не знает формы стаи. Намеренно игрушка.
+- [**anna-poesia**](https://github.com/annatchijova/anna-poesia) — *private*, стихи и рассказы.
